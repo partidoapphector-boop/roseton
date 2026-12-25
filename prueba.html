@@ -1,7 +1,9 @@
-<!doctype html><meta charset=utf-8><title>Prueba</title><pre id=o></pre><script>
-const B=['wss://broker.emqx.io:8084/mqtt','wss://broker.hivemq.com:8884/mqtt','wss://test.mosquitto.org:8081/mqtt','wss://mqtt.eclipseprojects.io:443/mqtt','wss://broker-cn.emqx.io:8084/mqtt'];
+<!doctype html><meta charset=utf-8><title>Prueba</title><pre id=o style="font:13px/1.5 monospace;white-space:pre-wrap"></pre><script src="https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js"></script><script>
 const o=document.getElementById('o');const log=s=>o.textContent+=s+'\n';
-for(const u of B){const t=performance.now();try{const w=new WebSocket(u,'mqtt');w.binaryType='arraybuffer';
+const mq=['wss://mqtt.eclipseprojects.io:443/mqtt','wss://mqtt.eclipseprojects.io/mqtt','wss://test.mosquitto.org/mqtt','wss://broker.emqx.io/mqtt','wss://broker.hivemq.com/mqtt','wss://broker.emqx.io:8084/mqtt'];
+for(const u of mq){const t=performance.now();const w=new WebSocket(u,'mqtt');w.binaryType='arraybuffer';
 w.onopen=()=>{log(u+' abierto '+(performance.now()-t|0)+'ms');const id='t'+Math.random().toString(36).slice(2,12);const b=[0,4,77,81,84,84,4,2,0,60,0,id.length,...[...id].map(c=>c.charCodeAt(0))];w.send(new Uint8Array([16,b.length,...b]))};
-w.onmessage=e=>log(u+' respuesta '+[...new Uint8Array(e.data)]+' '+(performance.now()-t|0)+'ms');w.onerror=()=>log(u+' error');w.onclose=e=>log(u+' cerrado '+e.code)}catch(e){log(u+' '+e)}}
+w.onmessage=e=>log(u+' respuesta '+[...new Uint8Array(e.data)]);w.onclose=e=>log(u+' cerrado '+e.code+' '+(performance.now()-t|0))}
+for(const u of ['wss://echo.websocket.org','wss://ws.postman-echo.com/raw','wss://relay.damus.io','wss://nos.lol','wss://relay.primal.net','wss://tracker.openwebtorrent.com','wss://ntfy.sh/roseton-prueba/ws']){const t=performance.now();const w=new WebSocket(u);w.onopen=()=>{log(u+' ABIERTO '+(performance.now()-t|0));};w.onclose=e=>log(u+' cerrado '+e.code)}
+const id='roseton-t'+Math.random().toString(36).slice(2,8);const a=new Peer(id);a.on('open',()=>{log('peerjs a abierto');const b=new Peer();b.on('open',()=>{log('peerjs b abierto');const c=b.connect(id);c.on('open',()=>{log('CANAL P2P abierto');c.send('hola')});c.on('error',e=>log('canal '+e))});b.on('error',e=>log('b '+e.type))});a.on('error',e=>log('a '+e.type));a.on('connection',c=>c.on('data',d=>log('recibido p2p: '+d)));
 </script>
