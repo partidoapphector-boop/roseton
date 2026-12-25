@@ -1,0 +1,172 @@
+¿Cuántos jugadores tiene un equipo de fútbol en el campo?|11|9|10|12
+¿Cuántos jugadores tiene un equipo de baloncesto en la pista?|5|6|7|4
+¿Cuántos jugadores por equipo hay en el campo en fútbol 7?|7|8|11|5
+¿Cuántos jugadores por equipo hay en la pista en fútbol sala?|5|7|6|11
+¿Cuántos jugadores por equipo hay en la pista en balonmano?|7|6|5|11
+¿Cuántos jugadores por equipo hay en la pista en voleibol?|6|5|7|8
+¿Quién es el único jugador de fútbol que puede coger el balón con las manos?|El portero|El capitán|El delantero|El defensa
+¿Desde qué distancia se tira un penalti en fútbol 11?|11 metros|9 metros|7 metros|15 metros
+¿Cuánto dura un partido de fútbol profesional sin prórroga?|90 minutos|60 minutos|100 minutos|80 minutos
+¿Qué pasa si te sacan dos tarjetas amarillas en un partido de fútbol?|Te expulsan|Nada|Tiras un penalti|Descansas diez minutos
+¿De qué color es la tarjeta que expulsa directamente a un jugador?|Roja|Amarilla|Azul|Verde
+¿Cómo se llama meter tres goles en un partido?|Hat-trick|Póker|Doblete|Repóker
+¿Cómo se llama cuando el balón sale por la banda y se saca con las manos?|Saque de banda|Saque de esquina|Penalti|Fuera de juego
+¿Cómo se llama también el saque de esquina?|Córner|Penalti|Falta|Volea
+¿Quién ayuda al árbitro desde las pantallas en el fútbol?|El VAR|El GPS|El DJ|El MVP
+¿Cada cuántos años se juega el Mundial de fútbol?|Cada cuatro|Cada dos|Cada tres|Cada año
+¿Qué selección ganó el Mundial de fútbol masculino de 2010?|España|Países Bajos|Alemania|Brasil
+¿Quién marcó el gol de España en la final del Mundial de 2010?|Andrés Iniesta|David Villa|Fernando Torres|Xavi
+¿En qué país se jugó el Mundial de fútbol de 2010?|En Sudáfrica|En Brasil|En Alemania|En España
+¿Qué selección ganó el Mundial de fútbol femenino de 2023?|España|Inglaterra|Estados Unidos|Suecia
+¿Qué selección ganó la Eurocopa masculina de 2024?|España|Inglaterra|Francia|Alemania
+¿Qué país ha ganado más Mundiales de fútbol masculino?|Brasil|Alemania|Argentina|Italia
+¿De qué país es Leo Messi?|De Argentina|De Brasil|De España|De Uruguay
+¿De qué país es Cristiano Ronaldo?|De Portugal|De Brasil|De España|De Italia
+¿De qué país era Pelé?|De Brasil|De Argentina|De Portugal|De México
+¿Qué equipo juega en el Camp Nou?|El Barcelona|El Real Madrid|El Valencia|El Sevilla
+¿Qué equipo juega en el Santiago Bernabéu?|El Real Madrid|El Atlético de Madrid|El Getafe|El Barcelona
+¿Qué equipo juega en San Mamés?|El Athletic Club|La Real Sociedad|El Osasuna|El Alavés
+¿Cómo se llama el estadio de la S. D. Huesca?|El Alcoraz|La Romareda|El Sadar|Mendizorroza
+¿De qué colores es la camiseta de la S. D. Huesca?|Azul y grana|Blanca|Verde y blanca|Roja y blanca
+¿Qué colores lleva la camiseta clásica del Barcelona?|Azul y grana|Rojo y blanco|Blanco|Verde
+¿De qué color es la primera camiseta del Real Madrid?|Blanca|Azul|Roja|Negra
+¿Qué colores lleva la camiseta clásica del Atlético de Madrid?|Rojo y blanco|Azul y blanco|Verde y blanco|Amarillo
+¿Qué equipo de fútbol viste de verde y blanco en Sevilla?|El Betis|El Sevilla|El Cádiz|El Málaga
+¿Qué equipo de fútbol es de Zaragoza y viste de blanco y azul?|El Real Zaragoza|El Teruel|La S. D. Huesca|El Ebro
+¿A qué equipo de fútbol se le llama «el submarino amarillo»?|Al Villarreal|Al Cádiz|A Las Palmas|Al Alcorcón
+¿Qué jugadora española ganó el Balón de Oro en 2021 y 2022?|Alexia Putellas|Aitana Bonmatí|Jenni Hermoso|Irene Paredes
+¿Qué jugadora española ganó el Balón de Oro en 2023 y 2024?|Aitana Bonmatí|Alexia Putellas|Olga Carmona|Salma Paralluelo
+¿Qué premio se da cada año al mejor futbolista del mundo?|El Balón de Oro|El Óscar|La Raqueta de Oro|El Goya
+¿Qué se le da al máximo goleador de las ligas de Europa?|La Bota de Oro|El Balón de Plata|El Guante de Oro|La Copa
+¿Qué parte del cuerpo no se puede usar en fútbol si no eres portero?|Las manos|La cabeza|El pecho|La rodilla
+¿En qué deporte se usa una raqueta y una pelota amarilla?|En el tenis|En el golf|En el hockey|En el béisbol
+¿Qué deporte se juega en una pista con paredes de cristal y palas?|El pádel|El tenis|El bádminton|El frontón a mano
+¿Con qué se juega al bádminton?|Con un volante|Con una pelota amarilla|Con un disco|Con un balón
+¿Qué deporte se juega sobre una mesa con palas pequeñas?|El tenis de mesa|El billar|El pádel|El bádminton
+¿Qué deportista español ha ganado 14 veces Roland Garros?|Rafa Nadal|Carlos Alcaraz|David Ferrer|Pau Gasol
+¿De qué deporte es Carlos Alcaraz?|De tenis|De golf|De ciclismo|De natación
+¿De qué región española es Carlos Alcaraz?|De Murcia|De Aragón|De Galicia|De Mallorca
+¿Con qué mano jugaba Rafa Nadal al tenis?|Con la izquierda|Con la derecha|Con las dos siempre|Cambiaba cada set
+¿De qué isla es Rafa Nadal?|De Mallorca|De Tenerife|De Ibiza|De Menorca
+¿Qué se dice en tenis cuando los dos van 40 iguales?|Deuce|Jaque|Strike|Set ball
+¿Cuántos puntos vale una canasta normal en baloncesto?|Dos|Uno|Tres|Cuatro
+¿Cuántos puntos vale un tiro libre en baloncesto?|Uno|Dos|Tres|Medio
+¿Cuántos puntos vale una canasta desde muy lejos, tras la línea?|Tres|Dos|Cuatro|Uno
+¿Cómo se llama la liga de baloncesto de Estados Unidos?|NBA|ACB|NFL|MLB
+¿Qué hermanos españoles triunfaron en la NBA?|Pau y Marc Gasol|Los hermanos Márquez|Los hermanos Alcaraz|Los hermanos Williams
+¿Qué jugador de los Chicago Bulls llevaba el 23 y era el mejor en los noventa?|Michael Jordan|LeBron James|Kobe Bryant|Magic Johnson
+¿Cómo se llama meter el balón en la canasta desde arriba con la mano?|Mate|Triple|Tapón|Bandeja de plata
+¿Cómo se llama cuando paras el tiro del rival con la mano en baloncesto?|Tapón|Mate|Rebote|Asistencia
+¿Qué hay que hacer con el balón para caminar en baloncesto?|Botarlo|Lanzarlo al aire|Pasarlo entre las piernas|Rodarlo
+¿A qué altura está el aro de baloncesto?|A 3,05 metros|A 2 metros|A 4 metros|A 5 metros
+¿Cada cuántos años se celebran los Juegos Olímpicos de verano?|Cada cuatro|Cada dos|Cada cinco|Cada año
+¿Cuántos aros tiene el símbolo olímpico?|Cinco|Seis|Cuatro|Siete
+¿De qué color es la medalla del primer puesto?|De oro|De plata|De bronce|De platino
+¿De qué color es la medalla del segundo puesto?|De plata|De oro|De bronce|De cobre
+¿De qué color es la medalla del tercer puesto?|De bronce|De plata|De oro|De hierro
+¿En qué ciudad española se celebraron los Juegos Olímpicos de 1992?|En Barcelona|En Madrid|En Sevilla|En Valencia
+¿Cómo se llamaba la mascota de los Juegos de Barcelona 92?|Cobi|Naranjito|Curro|Pilarín
+¿Cómo se llamaba la mascota del Mundial de fútbol de España 82?|Naranjito|Cobi|Curro|Fuleco
+¿En qué ciudad se celebraron los Juegos Olímpicos de 2024?|En París|En Tokio|En Londres|En Los Ángeles
+¿Cómo se llaman los Juegos para deportistas con discapacidad?|Paralímpicos|Olímpicos de invierno|Panamericanos|Mediterráneos
+¿Qué se enciende al empezar los Juegos Olímpicos?|El pebetero con la llama olímpica|Una hoguera de San Juan|Una vela gigante|Un faro
+¿Quién es el hombre más rápido de la historia en 100 metros?|Usain Bolt|Carl Lewis|Eliud Kipchoge|Rafa Nadal
+¿De qué país es Usain Bolt?|De Jamaica|De Estados Unidos|De Kenia|De Cuba
+¿Cuántos kilómetros tiene más o menos una maratón?|42|21|10|100
+¿Qué deporte consiste en correr, saltar y lanzar en un estadio?|El atletismo|La natación|El ciclismo|El remo
+¿Qué se pasan los corredores en una carrera de relevos?|Un testigo|Una pelota|Una antorcha|Una bandera
+¿En qué prueba de atletismo se usa un palo muy largo y flexible?|En el salto con pértiga|En el salto de altura|En la jabalina|En el triple salto
+¿Qué se lanza en atletismo y parece una lanza?|La jabalina|El disco|El martillo|El peso
+¿Qué saltan los corredores en una carrera de 110 metros?|Vallas|Charcos|Cuerdas|Colchonetas
+¿Cuál es el estilo de natación más rápido?|El crol|La braza|La espalda|El de perrito
+¿Qué estilo de natación se hace boca arriba?|Espalda|Crol|Braza|Mariposa
+¿Qué estilo de natación mueve los dos brazos a la vez como un insecto?|Mariposa|Espalda|Crol|Braza
+¿Quién ha ganado más medallas olímpicas en natación?|Michael Phelps|Usain Bolt|Mireia Belmonte|Mark Spitz
+¿Qué se ponen los nadadores para ver bajo el agua?|Gafas de natación|Gafas de sol|Un casco|Prismáticos
+¿En qué deporte se marca gol dentro de una piscina?|En el waterpolo|En la natación|En el remo|En el buceo
+¿Cómo se llama la natación en la que se baila en el agua con música?|Natación artística|Waterpolo|Buceo|Surf
+¿De qué color es el maillot del líder del Tour de Francia?|Amarillo|Rojo|Verde|Rosa
+¿De qué color es el maillot del líder de la Vuelta a España?|Rojo|Amarillo|Azul|Blanco
+¿De qué color es el maillot del líder del Giro de Italia?|Rosa|Rojo|Amarillo|Verde
+¿Qué ciclista español ganó cinco Tours seguidos?|Miguel Induráin|Alberto Contador|Perico Delgado|Alejandro Valverde
+¿Qué hay que llevar siempre en la cabeza al ir en bici?|Casco|Gorra|Sombrero|Diadema
+¿Cuántas ruedas tiene una bicicleta normal?|Dos|Tres|Cuatro|Una
+¿Qué piloto español ganó dos Mundiales de Fórmula 1?|Fernando Alonso|Carlos Sainz|Marc Márquez|Jorge Lorenzo
+¿En qué deporte compite Marc Márquez?|En motociclismo|En Fórmula 1|En tenis|En ciclismo
+¿Qué bandera se agita cuando termina una carrera de coches?|La de cuadros blancos y negros|La roja|La verde|La azul
+¿Cómo se llama el sitio donde cambian las ruedas a los coches de carreras?|Boxes|Banquillo|Vestuario|Tribuna
+¿Cómo se llama la carrera de coches y motos por el desierto que se corre en enero?|El Dakar|La Vuelta|Las 24 horas de Le Mans|La maratón
+¿Qué circuito aragonés está en Alcañiz?|Motorland|Montmeló|Jerez|Cheste
+¿Con qué se deslizan los esquiadores por la nieve?|Con esquís|Con patines|Con ruedas|Con remos
+¿Con qué se baja la nieve de pie y de lado sobre una sola tabla?|Con snowboard|Con trineo|Con patines|Con esquís de fondo
+¿Cuál de estas es una estación de esquí de Huesca?|Formigal|Sierra Nevada|Baqueira|Navacerrada
+¿Qué deporte se hace subiendo paredes de roca?|La escalada|El remo|La esgrima|El golf
+¿Qué deporte se practica en el mar con una tabla sobre las olas?|El surf|El esquí|El waterpolo|El patinaje
+¿Qué se usa para moverse sobre hielo?|Patines|Esquís|Aletas|Botas de fútbol
+¿Qué deporte se juega sobre hielo con un disco y palos?|El hockey sobre hielo|El curling|El patinaje artístico|El golf
+¿Qué deporte consiste en meter una pelotita en un hoyo con un palo?|El golf|El hockey|El béisbol|El tenis
+¿En qué deporte se usa un bate?|En el béisbol|En el tenis|En el rugby|En el golf
+¿Qué forma tiene el balón de rugby?|Ovalada|Redonda|Cuadrada|Plana
+¿En qué deporte se hacen «melés» y «ensayos»?|En el rugby|En el fútbol|En el baloncesto|En el balonmano
+¿En qué deporte se usan guantes para golpear en un ring?|En el boxeo|En el judo|En la esgrima|En el kárate
+¿De qué país es el judo?|De Japón|De China|De Corea del Sur|De Brasil
+¿De qué país es el taekwondo?|De Corea|De Japón|De China|De Tailandia
+¿Qué color de cinturón lleva un principiante en judo?|Blanco|Negro|Rojo|Verde
+¿Qué color de cinturón indica que eres muy bueno en kárate?|Negro|Blanco|Amarillo|Naranja
+¿Qué deporte usa espadas, floretes y máscara?|La esgrima|El tiro con arco|El boxeo|El rugby
+¿Qué deporte consiste en acertar en una diana con flechas?|El tiro con arco|La esgrima|El golf|La petanca
+¿Qué deporte se hace montando a caballo?|La equitación|El ciclismo|La halterofilia|El remo
+¿Qué deporte consiste en levantar pesas?|La halterofilia|La gimnasia|La natación|El atletismo
+¿Qué deporte usa aros, cintas, mazas y pelota con música?|La gimnasia rítmica|El baloncesto|La gimnasia artística|El patinaje
+¿Qué aparato de gimnasia es muy estrecho y se camina por encima?|La barra de equilibrio|El potro|Las anillas|El trampolín
+¿De qué país es la gimnasta Simone Biles?|De Estados Unidos|De Rumanía|De Rusia|De España
+¿Qué deporte tiene como piezas el rey, la reina y los peones?|El ajedrez|Las damas|El parchís|El billar
+¿Cuántas casillas tiene un tablero de ajedrez?|64|100|32|48
+¿Qué pieza de ajedrez se mueve en forma de L?|El caballo|El alfil|La torre|El peón
+¿Qué pieza de ajedrez se mueve en diagonal?|El alfil|La torre|El caballo|El peón al avanzar
+¿Qué se dice cuando ganas al ajedrez?|Jaque mate|Bingo|Gol|Strike
+¿Con cuántas piezas empieza cada jugador de ajedrez?|16|12|20|8
+¿Cómo se llama tirar todos los bolos de una vez?|Strike|Spare|Gol|Pleno al quince
+¿Cuántos bolos hay que tirar en la bolera?|10|9|12|6
+¿Qué se intenta en la petanca?|Dejar las bolas cerca del boliche|Tirar bolos|Meter gol|Romper las bolas
+¿Qué juego consiste en esquivar una cuerda que gira?|Saltar a la comba|La petanca|El escondite|Las canicas
+¿En qué juego se pinta en el suelo y se salta a la pata coja?|La rayuela|El pañuelo|La gallinita ciega|El escondite
+¿Qué hay que hacer antes de hacer deporte para no lesionarse?|Calentar|Dormir|Comer mucho|Ducharse
+¿Qué hay que beber cuando se hace mucho ejercicio?|Agua|Refresco|Café|Batido de nata
+¿Cómo se llama la persona que dirige y prepara a un equipo?|Entrenador|Árbitro|Presidente|Utillero
+¿Cómo se llama la persona que hace cumplir las reglas?|Árbitro|Entrenador|Capitán|Masajista
+¿Dónde se sientan los suplentes?|En el banquillo|En la grada|En el vestuario|En el córner
+¿Dónde se cambian de ropa los jugadores?|En el vestuario|En el banquillo|En la portería|En el palco
+¿Qué lleva el capitán de un equipo de fútbol en el brazo?|Un brazalete|Un reloj|Una pulsera de tela|Un guante
+¿Qué número suele llevar el portero titular?|El 1|El 10|El 9|El 7
+¿Qué número lleva tradicionalmente el delantero centro?|El 9|El 1|El 4|El 5
+¿Qué se ponen los futbolistas para protegerse la pierna por delante?|Espinilleras|Rodilleras|Coderas|Guantes
+¿Qué llevan debajo las botas de fútbol para no resbalar?|Tacos|Ruedas|Cuchillas|Muelles
+¿Qué se hace si un partido de eliminatoria sigue empatado tras la prórroga?|Tanda de penaltis|Se lanza una moneda|Se repite siempre|Gana el de casa
+¿Qué copa europea de clubes ha ganado más veces el Real Madrid?|La Champions League|La Copa del Rey|La Eurocopa|La Supercopa de España
+¿Cómo se llama la competición de España en la que participan equipos pequeños y grandes?|La Copa del Rey|La Champions|El Mundial|La Eurocopa
+¿Cuántos equipos juegan en la Primera División española?|20|18|22|16
+¿Cuántos puntos se dan por ganar un partido de liga de fútbol?|Tres|Dos|Uno|Cuatro
+¿Cuántos puntos se dan por empatar un partido de liga de fútbol?|Uno|Dos|Tres|Ninguno
+¿Cómo se llama un partido entre dos equipos de la misma ciudad?|Derbi|Clásico mundial|Final|Amistoso
+¿Qué dos equipos juegan «el Clásico» en España?|Real Madrid y Barcelona|Sevilla y Betis|Athletic y Real Sociedad|Valencia y Levante
+¿En qué deporte destacó Mireia Belmonte?|En natación|En tenis|En atletismo|En judo
+¿En qué deporte destaca Carolina Marín?|En bádminton|En tenis|En natación|En gimnasia
+¿En qué deporte fue campeón del mundo Javier Fernández?|En patinaje artístico|En esquí|En natación|En ciclismo
+¿En qué deporte ha destacado Teresa Perales, de Zaragoza?|En natación paralímpica|En baloncesto|En ciclismo|En esgrima
+¿Qué país inventó el fútbol moderno con sus reglas?|Inglaterra|Brasil|España|Italia
+¿Qué país es famoso por su equipo de rugby, los All Blacks?|Nueva Zelanda|Australia|Francia|Sudáfrica
+¿Qué hacen los All Blacks antes de cada partido?|La haka, una danza|Un minuto de silencio|Una carrera|Un sorteo
+¿Qué deporte es el más popular en India?|El críquet|El fútbol|El baloncesto|El tenis
+¿Qué luchadores japoneses son muy grandes y llevan moño?|Los de sumo|Los de judo|Los de kárate|Los samuráis
+¿En qué deporte se rema?|En el piragüismo|En el surf|En el esquí|En la vela ligera
+¿Qué mueve a un barco de vela?|El viento|Un motor|Los remos|Las olas
+¿Qué se usa para bajar flotando cuando te tiras de un avión?|Un paracaídas|Un globo|Un paraguas|Una cometa
+¿Cuántos sets hay que ganar en un partido de tenis normal al mejor de tres?|Dos|Uno|Tres|Cuatro
+¿Cómo se llama el punto directo de saque en tenis?|Ace|Mate|Triple|Globo
+¿En qué superficie se juega Roland Garros?|En tierra batida|En hierba|En cemento|En moqueta
+¿En qué superficie se juega Wimbledon?|En hierba|En tierra batida|En cemento|En arena
+¿Qué selección ganó el Mundial de fútbol masculino de 2026?|España|Argentina|Francia|Inglaterra
+¿Contra quién jugó España la final del Mundial de 2026?|Contra Argentina|Contra Brasil|Contra Francia|Contra Portugal
+¿Quién marcó el gol de España en la final del Mundial de 2026?|Ferran Torres|Lamine Yamal|Rodri|Nico Williams
+¿Cuántos Mundiales masculinos de fútbol ha ganado España?|Dos|Uno|Tres|Ninguno

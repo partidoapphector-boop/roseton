@@ -1,0 +1,20 @@
+@font-face{font-family:"Grenze Gotisch";src:url(../fuentes/grenze.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Alegreya Sans";src:url(../fuentes/alegreya-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Alegreya Sans";src:url(../fuentes/alegreya-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Alegreya Sans";src:url(../fuentes/alegreya-800.woff2) format("woff2");font-weight:800;font-display:swap}
+:root{color-scheme:dark;--piedra:#161311;--plomo:#0d0b0a;--hueso:#f4ead8;--gris:#b9ab97;--sol:#ffe3a1;--tinta:#1b1613;
+--geo:#12b5bd;--geo-c:#7ff3ee;--geo-o:#06393f;--esp:#e02b45;--esp-c:#ff98a0;--esp-o:#470a17;--his:#f2a516;--his-c:#ffe08a;--his-o:#4a2c04;--art:#9a4be0;--art-c:#dab0ff;--art-o:#2c1049;--cie:#2fae52;--cie-c:#a4f2a6;--cie-o:#0b3819;--dep:#2f62ec;--dep-c:#9dbcff;--dep-o:#0c1f55}
+[data-k="0"]{--v:var(--geo);--c:var(--geo-c);--o:var(--geo-o)}[data-k="1"]{--v:var(--esp);--c:var(--esp-c);--o:var(--esp-o)}[data-k="2"]{--v:var(--his);--c:var(--his-c);--o:var(--his-o)}
+[data-k="3"]{--v:var(--art);--c:var(--art-c);--o:var(--art-o)}[data-k="4"]{--v:var(--cie);--c:var(--cie-c);--o:var(--cie-o)}[data-k="5"]{--v:var(--dep);--c:var(--dep-c);--o:var(--dep-o)}[data-k="n"]{--v:#9fb4c9;--c:#f3f7fb;--o:#2c3847}
+*{box-sizing:border-box;min-width:0;margin:0}
+body{background:var(--piedra);color:var(--hueso);font-family:"Alegreya Sans",system-ui,sans-serif;font-weight:500;-webkit-tap-highlight-color:transparent}
+h1,h2,.g{font-family:"Grenze Gotisch",Georgia,serif;font-weight:600;line-height:1}
+button,input{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none;touch-action:manipulation}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+[hidden]{display:none!important}ol,ul{list-style:none;padding:0}svg.i{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}svg.i.r{fill:currentColor;stroke:none}
+/* Vidrio emplomado: todo lo que se puede tocar */
+.vid{position:relative;isolation:isolate;color:#fff;background:linear-gradient(155deg,var(--c) -30%,var(--v) 34%,color-mix(in srgb,var(--v) 55%,var(--o)) 100%);box-shadow:inset 0 0 0 .06em rgba(255,255,255,.28),inset 0 0 1.1em rgba(0,0,0,.4),0 0 0 .16em var(--plomo),0 0 0 .2em rgba(216,205,188,.34),0 .4em 1em rgba(0,0,0,.45);text-shadow:0 .06em .16em rgba(0,0,0,.6)}
+.vid::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:linear-gradient(112deg,transparent 18%,rgba(255,255,255,.2) 26%,transparent 34%,transparent 58%,rgba(255,255,255,.1) 64%,transparent 72%)}
+.luz{color:var(--tinta);text-shadow:none;--v:#f6d489;--c:#fffbef;--o:#b98d3c}
+.luz.vid{background:linear-gradient(155deg,#fffdf6,#ffe3a1 55%,#e9bd62)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}

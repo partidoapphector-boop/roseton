@@ -1,0 +1,168 @@
+¿Cuál es la capital de España?|Madrid|Barcelona|Sevilla|Valencia
+¿Cuál es la capital de Francia?|París|Lyon|Londres|Bruselas
+¿Cuál es la capital de Italia?|Roma|Milán|Venecia|Nápoles
+¿Cuál es la capital de Portugal?|Lisboa|Oporto|Faro|Coímbra
+¿Cuál es la capital del Reino Unido?|Londres|Mánchester|Dublín|Liverpool
+¿Cuál es la capital de Alemania?|Berlín|Múnich|Hamburgo|Viena
+¿Cuál es la capital de Grecia?|Atenas|Esparta|Creta|Estambul
+¿Cuál es la capital de Japón?|Tokio|Pekín|Osaka|Seúl
+¿Cuál es la capital de Estados Unidos?|Washington D. C.|Nueva York|Los Ángeles|Chicago
+¿Cuál es la capital de Argentina?|Buenos Aires|Córdoba|Lima|Montevideo
+¿Cuál es la capital de Marruecos?|Rabat|Casablanca|Marrakech|Tánger
+¿Cuál es la capital de Rusia?|Moscú|San Petersburgo|Kiev|Varsovia
+¿Cuál es la capital de Aragón?|Zaragoza|Huesca|Teruel|Pamplona
+¿Cuál es la capital de Andalucía?|Sevilla|Málaga|Granada|Cádiz
+¿Cuál es la capital de Cataluña?|Barcelona|Girona|Lleida|Tarragona
+¿Cuál es la capital de Galicia?|Santiago de Compostela|Vigo|A Coruña|Lugo
+¿Cuál es la capital del País Vasco?|Vitoria|Bilbao|San Sebastián|Pamplona
+¿Cuál es la capital de Extremadura?|Mérida|Badajoz|Cáceres|Plasencia
+¿Cuántas provincias tiene Aragón?|Tres|Dos|Cuatro|Cinco
+¿Cuál de estas ciudades es una provincia de Aragón?|Teruel|Soria|Lleida|Logroño
+¿Qué océano hay entre Europa y América?|El Atlántico|El Pacífico|El Índico|El Ártico
+¿Cuál es el océano más grande del mundo?|El Pacífico|El Atlántico|El Índico|El Ártico
+¿Cuál es el país más grande del mundo?|Rusia|China|Canadá|Estados Unidos
+¿Cuál es el país más pequeño del mundo?|Ciudad del Vaticano|Andorra|Mónaco|Malta
+¿Cuál es la montaña más alta del mundo?|El Everest|El Teide|El Aneto|El Mont Blanc
+¿Cuál es el pico más alto de España?|El Teide|El Aneto|El Mulhacén|El Moncayo
+¿Cuál es el pico más alto de los Pirineos?|El Aneto|El Teide|Monte Perdido|El Mulhacén
+¿Cuál es el río más largo de la península ibérica?|El Tajo|El Ebro|El Duero|El Guadalquivir
+¿Qué río pasa por Zaragoza?|El Ebro|El Tajo|El Duero|El Segura
+¿Qué río pasa por Sevilla?|El Guadalquivir|El Ebro|El Miño|El Júcar
+¿En qué mar desemboca el Ebro?|En el Mediterráneo|En el Cantábrico|En el mar Negro|En el mar Rojo
+¿Qué mar baña la costa de Valencia?|El Mediterráneo|El Cantábrico|El Báltico|El mar Negro
+¿Qué mar baña la costa de Santander?|El Cantábrico|El Mediterráneo|El mar Rojo|El Adriático
+¿En qué continente está España?|Europa|África|Asia|América
+¿En qué continente está Egipto?|África|Asia|Europa|Oceanía
+¿En qué continente está China?|Asia|Europa|África|América
+¿En qué continente está Brasil?|América|África|Asia|Oceanía
+¿En qué continente está Australia?|Oceanía|Asia|África|Europa
+¿Cuál es el continente más grande?|Asia|África|América|Europa
+¿Cuál es el continente más frío?|La Antártida|Europa|Asia|América
+¿Con qué país tiene España su frontera más larga?|Portugal|Francia|Andorra|Marruecos
+¿Qué cordillera separa España de Francia?|Los Pirineos|Los Alpes|Los Andes|Sierra Nevada
+¿Qué país pequeño está entre España y Francia?|Andorra|Mónaco|Luxemburgo|Malta
+¿Cuál de estas islas es una isla canaria?|Tenerife|Mallorca|Ibiza|Menorca
+¿Cuál de estas islas es una isla balear?|Menorca|Lanzarote|La Gomera|El Hierro
+¿En qué océano están las islas Canarias?|En el Atlántico|En el Pacífico|En el Índico|En el Ártico
+¿Dónde está la Torre Eiffel?|En París|En Londres|En Roma|En Nueva York
+¿Dónde está el Coliseo?|En Roma|En Atenas|En París|En Madrid
+¿Dónde está la Estatua de la Libertad?|En Nueva York|En Los Ángeles|En Londres|En Miami
+¿En qué ciudad está el reloj Big Ben?|En Londres|En Berlín|En París|En Dublín
+¿En qué ciudad está la Sagrada Familia?|En Barcelona|En Madrid|En Valencia|En Burgos
+¿En qué ciudad está la Alhambra?|En Granada|En Córdoba|En Toledo|En Sevilla
+¿En qué ciudad está la Basílica del Pilar?|En Zaragoza|En Huesca|En Burgos|En León
+¿En qué país están las pirámides de Guiza?|En Egipto|En Grecia|En India|En Perú
+¿En qué país está la Torre de Pisa?|En Italia|En Francia|En España|En Suiza
+¿En qué país está la Gran Muralla?|En China|En Japón|En India|En Corea del Sur
+¿Qué país tiene forma de bota?|Italia|Grecia|Portugal|Noruega
+¿Qué idioma se habla en Brasil?|Portugués|Español|Francés|Inglés
+¿Qué idioma se habla en México?|Español|Portugués|Inglés|Italiano
+¿Qué idioma se habla en Austria?|Alemán|Francés|Italiano|Ruso
+¿Cuántos colores distintos tiene la bandera de España, sin contar el escudo?|Dos|Tres|Cuatro|Uno
+¿De qué color es el círculo de la bandera de Japón?|Rojo|Azul|Verde|Amarillo
+¿Qué colores tiene la bandera de Francia?|Azul, blanco y rojo|Verde, blanco y rojo|Negro, rojo y amarillo|Azul, amarillo y rojo
+¿Qué colores tiene la bandera de Italia?|Verde, blanco y rojo|Azul, blanco y rojo|Verde, blanco y naranja|Negro, rojo y amarillo
+¿Qué lleva la bandera de Canadá en el centro?|Una hoja de arce|Una estrella|Un león|Un pino
+¿Cuántas estrellas tiene la bandera de Estados Unidos?|50|13|25|100
+¿Cómo se llama la línea que divide la Tierra en hemisferio norte y sur?|Ecuador|Meridiano de Greenwich|Trópico|Eje
+¿Qué punto cardinal señala la aguja de una brújula?|El norte|El sur|El este|El oeste
+¿Por qué punto cardinal sale el Sol?|Por el este|Por el oeste|Por el norte|Por el sur
+¿Por qué punto cardinal se pone el Sol?|Por el oeste|Por el este|Por el norte|Por el sur
+¿Cómo se llama una porción de tierra rodeada de agua por todas partes?|Isla|Península|Cabo|Istmo
+¿Cómo se llama la tierra rodeada de agua por todas partes menos por una?|Península|Isla|Golfo|Archipiélago
+¿Cómo se llama un conjunto de islas?|Archipiélago|Cordillera|Península|Delta
+¿Cómo se llama un conjunto de montañas unidas?|Cordillera|Archipiélago|Meseta|Llanura
+¿Cómo se llama el lugar donde nace un río?|Nacimiento|Desembocadura|Afluente|Cauce
+¿Cómo se llama el lugar donde un río llega al mar?|Desembocadura|Nacimiento|Afluente|Cascada
+¿Cómo se llama un río que va a parar a otro río?|Afluente|Arroyo seco|Lago|Canal
+¿Cómo se llama una montaña que puede echar lava?|Volcán|Glaciar|Meseta|Duna
+¿Qué es un oasis?|Un sitio con agua en el desierto|Una montaña con nieve|Una isla sin gente|Un río muy largo
+¿Cuál es el desierto cálido más grande del mundo?|El Sáhara|El Gobi|El de Atacama|El Kalahari
+¿Qué selva es la más grande del mundo?|La Amazonia|La del Congo|La Selva Negra|La de Borneo
+¿Cuál es el río más caudaloso del mundo?|El Amazonas|El Nilo|El Danubio|El Misisipi
+¿Qué río atraviesa Egipto?|El Nilo|El Congo|El Ganges|El Tíber
+¿Qué río pasa por París?|El Sena|El Támesis|El Rin|El Tíber
+¿Qué río pasa por Londres?|El Támesis|El Sena|El Danubio|El Volga
+¿Qué ciudad italiana es famosa por sus canales y góndolas?|Venecia|Roma|Turín|Bolonia
+¿De qué país son típicos los canguros?|Australia|Sudáfrica|India|Canadá
+¿En qué país viven en libertad los osos panda?|China|Japón|Rusia|India
+¿Dónde viven los pingüinos emperador?|En la Antártida|En el Polo Norte|En Groenlandia|En Alaska
+¿Dónde viven los osos polares?|En el Ártico|En la Antártida|En los Andes|En los Alpes
+¿Qué moneda se usa en España?|El euro|La libra|El dólar|El franco
+¿Qué moneda se usa en Estados Unidos?|El dólar|El euro|La libra|El peso
+¿Qué moneda se usa en Japón?|El yen|El euro|El dólar|La rupia
+¿Qué moneda se usa en el Reino Unido?|La libra|El euro|El dólar|La corona
+¿De qué país es típica la pizza?|Italia|Francia|Estados Unidos|Grecia
+¿De qué país es típico el sushi?|Japón|China|Tailandia|Corea del Sur
+¿De qué país son típicos los tacos?|México|Argentina|España|Brasil
+¿De qué comunidad es típica la paella?|Comunidad Valenciana|Galicia|Asturias|País Vasco
+¿De qué comunidad es típica la fabada?|Asturias|Andalucía|Murcia|Canarias
+¿En qué ciudad se celebran las Fallas?|En Valencia|En Pamplona|En Sevilla|En Bilbao
+¿En qué ciudad se celebran los Sanfermines?|En Pamplona|En Logroño|En Huesca|En Burgos
+¿En qué ciudad se celebran las fiestas de San Lorenzo, con la albahaca?|En Huesca|En Teruel|En Zaragoza|En Soria
+¿Cuántas comunidades autónomas tiene España?|17|15|20|12
+¿Cuáles son las dos ciudades autónomas de España?|Ceuta y Melilla|Cádiz y Málaga|Ibiza y Palma|Vigo y Lugo
+¿Qué comunidad tiene más provincias en España?|Castilla y León|Andalucía|Cataluña|Galicia
+¿En qué comunidad está la ciudad de Málaga?|Andalucía|Murcia|Extremadura|Comunidad Valenciana
+¿En qué comunidad está la ciudad de Bilbao?|País Vasco|Navarra|Cantabria|Asturias
+¿En qué comunidad está la ciudad de Toledo?|Castilla-La Mancha|Castilla y León|Madrid|Extremadura
+¿En qué provincia está Jaca?|Huesca|Teruel|Zaragoza|Navarra
+¿Qué parque nacional está en la provincia de Huesca?|Ordesa y Monte Perdido|Doñana|Teide|Picos de Europa
+¿En qué comunidad está el parque nacional de Doñana?|Andalucía|Galicia|Aragón|Asturias
+¿En qué isla está el Teide?|Tenerife|Gran Canaria|La Palma|Mallorca
+¿Cuál es la isla más grande de las Baleares?|Mallorca|Menorca|Ibiza|Formentera
+¿Qué ciudad española tiene un acueducto romano muy famoso?|Segovia|Bilbao|Vigo|Alicante
+¿Qué dos países forman la mayor parte de la península ibérica?|España y Portugal|España y Francia|Italia y España|Portugal y Marruecos
+¿Qué país está al sur de España, cruzando el estrecho de Gibraltar?|Marruecos|Argelia|Túnez|Egipto
+¿Cuál de estos países NO está en Europa?|Perú|Suecia|Polonia|Croacia
+¿Cuál de estos países NO está en América?|Kenia|Chile|Cuba|Colombia
+¿Cuál de estos países está en África?|Senegal|Noruega|Vietnam|Ecuador
+¿Cuál de estos países está en Asia?|India|Nigeria|Bolivia|Hungría
+¿De qué país es capital Lima?|Perú|Chile|Bolivia|Ecuador
+¿De qué país es capital Bruselas?|Bélgica|Países Bajos|Suiza|Dinamarca
+¿De qué país es capital Dublín?|Irlanda|Escocia|Gales|Islandia
+¿De qué país es capital Pekín?|China|Japón|Mongolia|Corea del Sur
+¿De qué país es capital El Cairo?|Egipto|Marruecos|Libia|Turquía
+¿De qué país es capital Oslo?|Noruega|Suecia|Finlandia|Dinamarca
+¿De qué país es capital Varsovia?|Polonia|Hungría|Ucrania|Rumanía
+¿De qué país es capital La Habana?|Cuba|México|Panamá|Colombia
+¿De qué país es capital Bogotá?|Colombia|Venezuela|Ecuador|Perú
+¿Cómo se llaman las personas que son de Huesca?|Oscenses|Huesqueños|Zaragozanos|Turolenses
+¿Cómo se llaman las personas que son de Teruel?|Turolenses|Teruelanos|Oscenses|Tudelanos
+¿Cómo se llaman las personas que son de Madrid?|Madrileños|Madridistas|Madrigales|Madrinos
+¿Cómo se llama a los que son de Bélgica?|Belgas|Belgianos|Bruselos|Belgueses
+¿Cómo se llama a los que son de Polonia?|Polacos|Polonianos|Polones|Polinesios
+¿Qué país de Europa tiene muchos molinos de viento y tulipanes?|Países Bajos|Grecia|Austria|Rumanía
+¿En qué país nació la costumbre de tomar el té a las cinco?|En Inglaterra|En Alemania|En Italia|En Rusia
+¿Qué país es famoso por sus fiordos y sus vikingos?|Noruega|Italia|Portugal|Hungría
+¿En qué país está el Taj Mahal?|En India|En China|En Egipto|En Turquía
+¿En qué país está Machu Picchu?|En Perú|En México|En Argentina|En Colombia
+¿En qué ciudad está el Cristo Redentor con los brazos abiertos?|En Río de Janeiro|En Buenos Aires|En Lisboa|En Bogotá
+¿Qué cordillera recorre América del Sur de arriba abajo?|Los Andes|Los Alpes|El Himalaya|Las Rocosas
+¿En qué cordillera está el Everest?|En el Himalaya|En los Andes|En los Alpes|En el Atlas
+¿Qué cordillera pasa por Suiza?|Los Alpes|Los Pirineos|Los Andes|Los Urales
+¿Qué cubre casi tres cuartas partes de la Tierra?|El agua|La arena|El bosque|El hielo
+¿Cuántos océanos se suelen contar en la Tierra?|Cinco|Tres|Siete|Diez
+¿Qué forma tiene la Tierra?|Casi una esfera|Un cubo|Un disco plano|Un cilindro
+¿Cómo se llama el libro que reúne muchos mapas?|Atlas|Diccionario|Novela|Cómic
+¿Cómo se llama el mapa redondo que representa la Tierra?|Globo terráqueo|Plano|Brújula|Croquis
+¿Qué aparato nos dice dónde estamos usando satélites?|El GPS|El termómetro|El microscopio|El reloj de arena
+¿Qué significan las zonas azules en un mapa?|Agua|Bosque|Montañas|Carreteras
+¿En un mapa físico, qué se suele pintar de marrón?|Las montañas|El mar|Los ríos|Las ciudades
+¿Qué hay justo en el extremo norte de la Tierra?|El Polo Norte|El ecuador|El trópico|El Polo Sur
+¿En qué estación estamos en España cuando es verano en Argentina?|En invierno|En verano|En primavera|En otoño
+¿Qué país tiene más habitantes que ninguno en América?|Estados Unidos|México|Canadá|Argentina
+¿Qué estrecho separa España de Marruecos?|El de Gibraltar|El de Bering|El de Magallanes|El de Mesina
+¿Cómo se llama el túnel que une Francia con Inglaterra bajo el mar?|Eurotúnel|Túnel del Támesis|Canfranc|Gran Canal
+¿En qué provincia está la estación de Canfranc?|En Huesca|En Teruel|En Lleida|En Navarra
+¿Qué costa española está en Alicante?|La Costa Blanca|La Costa Brava|La Costa da Morte|La Costa de la Luz
+¿Dónde está la Costa Brava?|En Girona|En Huelva|En Almería|En Vigo
+¿Qué canal une el océano Atlántico y el Pacífico?|El de Panamá|El de Suez|El de la Mancha|El Canal Imperial
+¿Qué país de Europa es famoso por el chocolate, los relojes y las montañas?|Suiza|Portugal|Finlandia|Grecia
+¿Qué gran isla helada pertenece a Dinamarca?|Groenlandia|Islandia|Irlanda|Sicilia
+¿Qué isla grande está al este de África?|Madagascar|Cuba|Sicilia|Jamaica
+¿En qué país está la ciudad de Sídney?|En Australia|En Canadá|En Nueva Zelanda|En Sudáfrica
+¿En qué comunidad está el cabo de Finisterre?|Galicia|Cantabria|Andalucía|Murcia
+¿A qué ciudad llegan los peregrinos del Camino de Santiago?|A Santiago de Compostela|A Oviedo|A León|A Pontevedra
+¿En qué ciudad española está la Giralda?|En Sevilla|En Granada|En Cádiz|En Valencia
+¿En qué ciudad está el museo Guggenheim de España?|En Bilbao|En Madrid|En Málaga|En Gijón

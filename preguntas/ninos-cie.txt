@@ -1,0 +1,174 @@
+¿Cuántas patas tiene una araña?|Ocho|Seis|Diez|Doce
+¿Cuántas patas tiene un insecto?|Seis|Ocho|Cuatro|Diez
+¿Cuál es el animal terrestre más rápido?|El guepardo|El león|El caballo|El galgo
+¿Cuál es el animal más grande del mundo?|La ballena azul|El elefante africano|El tiburón blanco|La jirafa
+¿Cuál es el animal terrestre más grande?|El elefante africano|El rinoceronte|El hipopótamo|La jirafa
+¿Cuál es el animal más alto?|La jirafa|El elefante|El avestruz|El camello
+¿Cuál es el ave más grande del mundo?|El avestruz|El águila|El cóndor|El flamenco
+¿Qué ave no puede volar?|El pingüino|El gorrión|La cigüeña|El águila
+¿Cómo se llama la cría de la vaca?|Ternero|Potro|Cordero|Cabrito
+¿Cómo se llama la cría del caballo?|Potro|Ternero|Lechón|Cachorro
+¿Cómo se llama la cría de la oveja?|Cordero|Cabrito|Ternero|Potro
+¿Cómo se llama la cría de la rana?|Renacuajo|Alevín|Oruga|Polluelo
+¿Cómo se llama la hembra del caballo?|Yegua|Vaca|Mula|Burra
+¿Cómo se llama el macho de la gallina?|Gallo|Pavo|Ganso|Pollito
+¿Qué come el panda gigante casi todo el tiempo?|Bambú|Pescado|Miel|Hormigas
+¿Qué come el koala?|Hojas de eucalipto|Bambú|Peces|Plátanos
+¿Qué producen las abejas?|Miel|Leche|Seda|Queso
+¿Dónde viven las abejas?|En una colmena|En un nido de barro|En una madriguera|En una telaraña
+¿Quién manda y pone los huevos en la colmena?|La abeja reina|El zángano|La obrera|El rey abeja
+¿Qué hace la oruga antes de ser mariposa?|Un capullo o crisálida|Un nido|Una telaraña|Una madriguera
+¿Qué animal fabrica la seda?|El gusano de seda|La oveja|La araña de río|La cabra
+¿Qué animal nos da la lana?|La oveja|La vaca|El cerdo|El conejo de monte
+¿Cómo se llaman los animales que solo comen plantas?|Herbívoros|Carnívoros|Omnívoros|Insectívoros
+¿Cómo se llaman los animales que comen carne?|Carnívoros|Herbívoros|Frugívoros|Rumiantes
+¿Cómo se llaman los animales que comen de todo?|Omnívoros|Carnívoros|Herbívoros|Vegetarianos
+¿Cómo se llaman los animales que nacen de un huevo?|Ovíparos|Vivíparos|Mamíferos|Rumiantes
+¿Qué animal es un mamífero que vive en el mar?|El delfín|El tiburón|El atún|El pulpo
+¿Qué mamífero puede volar?|El murciélago|La ardilla común|El avestruz|El pingüino
+¿Qué animal lleva a su cría en una bolsa?|El canguro|El oso|La cebra|El mono
+¿Qué animal duerme colgado boca abajo?|El murciélago|El búho|El gato|El zorro
+¿Cuántos tentáculos o brazos tiene un pulpo?|Ocho|Seis|Diez|Cuatro
+¿Qué animal cambia de color para esconderse?|El camaleón|El perro|La cebra|El hámster
+¿Qué lleva el caracol a la espalda?|Una concha|Una mochila de piel|Una pluma|Una escama gigante
+¿Qué animal es famoso por ser muy lento y vivir en los árboles?|El perezoso|El guepardo|El lince|El halcón
+¿Qué felino en peligro vive en España y tiene pinceles en las orejas?|El lince ibérico|El tigre|El puma|El leopardo
+¿Qué ave enorme sin plumas en la cabeza come animales muertos?|El buitre|El búho|El loro|El pavo real
+¿Qué ave de los Pirineos come huesos?|El quebrantahuesos|El águila real|El cernícalo|El mochuelo
+¿Qué pájaro construye nidos en los campanarios y torres de España?|La cigüeña|El pingüino|El pato|La codorniz
+¿Qué animal hace presas en los ríos con troncos?|El castor|La nutria|La rana|El cisne
+¿Cómo se llama la casa del conejo?|Madriguera|Colmena|Nido|Hormiguero
+¿Qué hace el oso en invierno?|Hiberna|Se va a África|Cambia de piel|Pone huevos
+¿Cómo se llama el viaje que hacen muchas aves cuando llega el frío?|Migración|Hibernación|Excursión|Fotosíntesis
+¿Qué usan los peces para respirar?|Las branquias|Los pulmones|La cola|Las aletas
+¿Qué tienen en la piel los peces?|Escamas|Plumas|Pelo|Púas
+¿Cuántos corazones tiene un pulpo?|Tres|Uno|Dos|Ocho
+¿De qué color es la sangre de las personas?|Roja|Azul|Verde|Transparente
+¿Cuántos dedos tenemos en total entre manos y pies?|20|10|18|22
+¿Qué órgano bombea la sangre?|El corazón|El pulmón|El estómago|El hígado
+¿Con qué órgano pensamos?|Con el cerebro|Con el corazón|Con el hígado|Con los riñones
+¿Con qué órganos respiramos?|Con los pulmones|Con los riñones|Con el estómago|Con el corazón
+¿Adónde va la comida después de tragarla?|Al estómago|A los pulmones|Al cerebro|Al corazón
+¿Cuántos sentidos tenemos según lo que se aprende en el cole?|Cinco|Tres|Cuatro|Siete
+¿Con qué sentido notamos si algo está caliente al tocarlo?|Con el tacto|Con el gusto|Con el oído|Con la vista
+¿Con qué parte del cuerpo notamos los sabores?|Con la lengua|Con la nariz|Con los dientes|Con los labios
+¿Cuál es el órgano más grande del cuerpo?|La piel|El hígado|El cerebro|El estómago
+¿Cuál es el hueso más largo del cuerpo?|El fémur|El húmero|La costilla|La tibia
+¿Cómo se llaman los huesos que protegen el cerebro?|Cráneo|Costillas|Pelvis|Columna
+¿Cuántos huesos tiene más o menos un adulto?|206|100|350|50
+¿Cómo se llama la articulación de la mitad de la pierna?|Rodilla|Codo|Tobillo|Muñeca
+¿Cómo se llama la articulación de la mitad del brazo?|Codo|Rodilla|Hombro|Tobillo
+¿Cuántos dientes de leche tenemos normalmente?|20|32|10|28
+¿Cuántos dientes tiene un adulto contando las muelas del juicio?|32|20|28|40
+¿Qué hay que hacer después de comer para cuidar los dientes?|Cepillárselos|Comer caramelos|Beber refresco|Dormir
+¿Qué planeta es el nuestro?|La Tierra|Marte|Venus|Júpiter
+¿Cuál es el planeta más grande del sistema solar?|Júpiter|Saturno|La Tierra|Neptuno
+¿Cuál es el planeta más cercano al Sol?|Mercurio|Venus|Marte|La Tierra
+¿Qué planeta es conocido como el planeta rojo?|Marte|Venus|Júpiter|Saturno
+¿Qué planeta tiene los anillos más famosos?|Saturno|Marte|Mercurio|Venus
+¿Cuántos planetas tiene el sistema solar?|Ocho|Nueve|Siete|Diez
+¿Qué es el Sol?|Una estrella|Un planeta|Un satélite|Un cometa
+¿Qué es la Luna?|Un satélite de la Tierra|Una estrella|Un planeta|Un cometa
+¿Cuánto tarda la Tierra en dar una vuelta sobre sí misma?|Un día|Un mes|Un año|Una hora
+¿Cuánto tarda la Tierra en dar una vuelta al Sol?|Un año|Un día|Un mes|Una semana
+¿Cuánto tarda más o menos la Luna en dar una vuelta a la Tierra?|Un mes|Un día|Un año|Una semana
+¿Cómo se llama nuestra galaxia?|Vía Láctea|Andrómeda|Osa Mayor|Orión
+¿Cómo se llama cuando la Luna se ve entera y redonda?|Luna llena|Luna nueva|Cuarto creciente|Cuarto menguante
+¿Qué pasa en un eclipse de Sol?|La Luna tapa al Sol|El Sol se apaga|La Tierra tapa al Sol|Una nube tapa al Sol
+¿Con qué aparato se ven los planetas lejanos?|Con un telescopio|Con un microscopio|Con un termómetro|Con un periscopio
+¿Con qué aparato se ven cosas muy pequeñas, como las células?|Con un microscopio|Con un telescopio|Con unos prismáticos|Con una brújula
+¿Qué fuerza hace que las cosas caigan al suelo?|La gravedad|El magnetismo|La electricidad|El viento
+¿Qué científico se dice que pensó en la gravedad al ver caer una manzana?|Newton|Einstein|Darwin|Galileo
+¿A qué temperatura se congela el agua?|A 0 °C|A 10 °C|A 100 °C|A 50 °C
+¿A qué temperatura hierve el agua al nivel del mar?|A 100 °C|A 50 °C|A 0 °C|A 200 °C
+¿Cómo se llama el agua en estado sólido?|Hielo|Vapor|Niebla|Rocío
+¿En qué se convierte el agua cuando hierve?|En vapor|En hielo|En aire frío|En nieve
+¿Qué necesitan las plantas para vivir?|Agua, luz y aire|Solo tierra|Solo sombra|Leche y sal
+¿Cómo se llama el proceso con el que las plantas fabrican su alimento?|Fotosíntesis|Digestión|Hibernación|Evaporación
+¿Qué gas necesitamos respirar para vivir?|El oxígeno|El helio|El dióxido de carbono|El butano
+¿Qué gas hace que los globos suban solos?|El helio|El oxígeno|El nitrógeno|El dióxido de carbono
+¿Qué parte de la planta está bajo tierra y absorbe agua?|La raíz|El tallo|La flor|La hoja
+¿Qué parte de la planta suele ser verde y plana?|La hoja|La raíz|La semilla|El fruto
+¿Qué árbol da bellotas?|La encina|El pino|El manzano|La palmera
+¿Qué árbol da piñas y piñones?|El pino|El olivo|El cerezo|El roble
+¿Qué árbol da aceitunas?|El olivo|El almendro|El pino|El naranjo
+¿De qué fruto sale el aceite de oliva?|De la aceituna|De la uva|De la almendra|De la nuez
+¿De qué fruta se hace el vino?|De la uva|De la manzana|De la fresa|De la naranja
+¿De qué cereal se hace normalmente el pan?|Del trigo|Del arroz|Del maíz|De la avena
+¿Cómo se llama el árbol que pierde las hojas en otoño?|De hoja caduca|De hoja perenne|De hoja dura|De hoja roja
+¿En qué se convierte la flor del cerezo?|En cereza|En piña|En bellota|En castaña
+¿Cuál de estas es una fruta?|El kiwi|La zanahoria|El puerro|La cebolla
+¿Qué hortaliza hace llorar al cortarla?|La cebolla|El pepino|El calabacín|La lechuga
+¿Qué parte de la zanahoria nos comemos?|La raíz|La flor|La hoja|La semilla
+¿Cuántos colores se dice que tiene el arcoíris?|Siete|Cinco|Seis|Diez
+¿Qué hace falta para que salga el arcoíris?|Sol y gotas de agua|Solo viento|Nieve y noche|Truenos
+¿Qué se ve antes en una tormenta?|El relámpago|El trueno|Los dos a la vez|El arcoíris
+¿Qué instrumento mide la temperatura?|El termómetro|El barómetro|La regla|La báscula
+¿Qué instrumento mide el peso?|La báscula|El termómetro|El reloj|La cinta métrica
+¿Cómo se llama una tormenta de viento que gira en forma de embudo?|Tornado|Terremoto|Tsunami|Granizo
+¿Cómo se llama cuando tiembla el suelo?|Terremoto|Tornado|Tormenta|Eclipse
+¿Cómo se llama una ola gigante causada por un terremoto?|Tsunami|Marea|Tornado|Remolino
+¿Cómo se llama la roca derretida que sale de un volcán?|Lava|Arena|Ceniza|Barro
+¿De dónde saca energía una placa solar?|Del Sol|Del viento|Del agua|Del carbón
+¿Qué mueve a los molinos modernos llamados aerogeneradores?|El viento|El Sol|El agua del mar|El vapor
+¿En qué contenedor se tira el papel y el cartón?|En el azul|En el amarillo|En el verde|En el marrón
+¿En qué contenedor se tiran los envases de plástico y las latas?|En el amarillo|En el azul|En el verde|En el marrón
+¿En qué contenedor se tira el vidrio?|En el verde|En el azul|En el amarillo|En el marrón
+¿En qué contenedor van los restos de comida?|En el marrón|En el azul|En el amarillo|En el verde
+¿Cuáles son las tres erres del medio ambiente?|Reducir, reutilizar y reciclar|Romper, reír y rodar|Regar, recoger y revisar|Reparar, rellenar y rascar
+¿Qué atrae un imán?|El hierro|La madera|El plástico|El papel
+¿Qué viaja más rápido?|La luz|El sonido|Un avión|Un cohete
+¿Cuánto es 7 por 8?|56|54|64|48
+¿Cuánto es 9 por 6?|54|56|45|63
+¿Cuánto es 12 por 12?|144|124|122|148
+¿Cuánto es la mitad de 50?|25|20|30|15
+¿Cuánto es el doble de 35?|70|65|75|60
+¿Cuánto es 100 menos 37?|63|73|67|53
+¿Cuántos lados tiene un hexágono?|Seis|Cinco|Siete|Ocho
+¿Cuántos lados tiene un pentágono?|Cinco|Seis|Cuatro|Siete
+¿Cuántos lados tiene un octógono?|Ocho|Seis|Siete|Diez
+¿Cuántos lados tiene un triángulo?|Tres|Cuatro|Cinco|Dos
+¿Qué figura tiene cuatro lados iguales y cuatro ángulos rectos?|El cuadrado|El rectángulo|El rombo|El trapecio
+¿Cuántas caras tiene un cubo?|Seis|Cuatro|Ocho|Doce
+¿Cuántos minutos tiene una hora?|60|100|30|24
+¿Cuántos segundos tiene un minuto?|60|100|30|24
+¿Cuántas horas tiene un día?|24|12|20|60
+¿Cuántos días tiene un año bisiesto?|366|365|364|360
+¿Cada cuántos años hay un año bisiesto, normalmente?|Cada cuatro|Cada dos|Cada cinco|Cada diez
+¿Qué mes tiene menos días?|Febrero|Abril|Junio|Septiembre
+¿Cuántos meses tienen 31 días?|Siete|Seis|Ocho|Cinco
+¿Cuántos gramos tiene un kilo?|1.000|100|10|10.000
+¿Cuántos metros tiene un kilómetro?|1.000|100|10|500
+¿Cuántos centímetros tiene un metro?|100|10|1.000|50
+¿Qué número es par?|14|7|21|33
+¿Qué número es impar?|9|8|12|20
+¿Cuál de estos números es primo?|7|8|9|10
+¿Qué animal ladra?|El perro|El gato|El lobo marino|La oveja
+¿Qué animal relincha?|El caballo|La vaca|El cerdo|La cabra
+¿Qué sonido hace el búho?|Ulula|Ladra|Maúlla|Relincha
+¿Qué animal es el rey de la selva, según el dicho?|El león|El tigre|El elefante|El gorila
+¿Qué diferencia de color tienen las rayas de una cebra?|Blanco y negro|Marrón y blanco|Negro y naranja|Gris y blanco
+¿Qué animal tiene el cuerpo lleno de púas y se hace una bola?|El erizo|El topo|El ratón|El conejo
+¿Qué animal excava túneles y casi no ve?|El topo|El lince|El águila|El zorro
+¿Cómo se llama un grupo de lobos?|Manada|Rebaño|Bandada|Enjambre
+¿Cómo se llama un grupo de abejas volando juntas?|Enjambre|Manada|Rebaño|Banco
+¿Cómo se llama un grupo de peces?|Banco|Rebaño|Jauría|Piara
+¿Cómo se llama un grupo de ovejas?|Rebaño|Bandada|Enjambre|Banco
+¿Cuántas jorobas tiene un dromedario?|Una|Dos|Tres|Ninguna
+¿Cuántas jorobas tiene un camello bactriano?|Dos|Una|Tres|Ninguna
+¿Qué guarda el camello en sus jorobas?|Grasa|Agua|Aire|Arena
+¿Qué reptil saca la lengua partida en dos?|La serpiente|La tortuga|El cocodrilo|La rana
+¿Qué animal puede perder la cola y le vuelve a crecer?|La lagartija|El perro|El caballo|El gato
+¿Cuál de estos animales vive más años?|La tortuga gigante|El perro|El conejo|El caballo
+¿Qué médico cuida a los animales?|El veterinario|El dentista|El oculista|El pediatra
+¿Qué médico cuida a los niños?|El pediatra|El veterinario|El cardiólogo|El podólogo
+¿Qué fruta tiene mucha vitamina C?|La naranja|El plátano|El coco|La sandía
+¿Qué alimento tiene mucho calcio, bueno para los huesos?|La leche|El azúcar|El aceite|La lechuga
+¿Cuál es el metal del que está hecho un anillo dorado de verdad?|Oro|Plata|Cobre|Hierro
+¿Qué metal es líquido y se usaba en los termómetros antiguos?|El mercurio|El hierro|El oro|El aluminio
+¿Cuál es el mineral más duro?|El diamante|El yeso|El cuarzo|El talco
+¿De qué se saca el papel?|De la madera de los árboles|De la arena|Del petróleo|De la lana
+¿De qué está hecho sobre todo el cristal de una ventana?|De arena fundida|De hielo|De plástico|De sal
+¿Qué líquido sale de la tierra y se usa para hacer gasolina?|El petróleo|El agua|La lava|El mercurio
+¿Cómo se llama el robot de la NASA que llegó a Marte en 2021?|Perseverance|Apolo|Sputnik|Hubble
+¿Qué necesita un astronauta para respirar en el espacio?|Un traje con oxígeno|Una mascarilla de papel|Un tubo de buceo|Nada

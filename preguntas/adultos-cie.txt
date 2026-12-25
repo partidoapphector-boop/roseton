@@ -1,0 +1,173 @@
+¿Cuál es el símbolo químico del oro?|Au|Ag|Or|Go
+¿Cuál es el símbolo químico de la plata?|Ag|Au|Pt|Pl
+¿Cuál es el símbolo químico del hierro?|Fe|Hi|Ir|Fr
+¿Cuál es el símbolo químico del sodio?|Na|So|S|Sn
+¿Cuál es el símbolo químico del potasio?|K|P|Po|Pt
+¿Cuál es el símbolo químico del cobre?|Cu|Co|Cb|Cr
+¿Cuál es el símbolo químico del plomo?|Pb|Pl|Po|Pm
+¿Cuál es el símbolo químico del mercurio?|Hg|Me|Mc|Mr
+¿Cuál es el símbolo químico del estaño?|Sn|Es|St|Et
+¿Cuál es el primer elemento de la tabla periódica?|El hidrógeno|El helio|El oxígeno|El litio
+¿Cuál es el número atómico del carbono?|6|12|8|14
+¿Cuál es el elemento más abundante del universo?|El hidrógeno|El helio|El oxígeno|El carbono
+¿Cuál es el gas más abundante en la atmósfera terrestre?|El nitrógeno|El oxígeno|El dióxido de carbono|El argón
+¿Cuál es el metal más abundante en la corteza terrestre?|El aluminio|El hierro|El cobre|El magnesio
+¿Qué químico ruso ordenó los elementos en la tabla periódica?|Mendeléyev|Lavoisier|Dalton|Bohr
+¿Cuál es la fórmula química de la sal común?|NaCl|KCl|HCl|CaCO₃
+¿Cuál es la fórmula del dióxido de carbono?|CO₂|CO|O₂|CH₄
+¿Cuál es la fórmula del metano?|CH₄|CO₂|NH₃|C₂H₆
+¿Qué gas huele a huevos podridos?|El sulfuro de hidrógeno|El metano puro|El amoniaco|El ozono
+¿Cuál es el pH de una sustancia neutra?|7|0|14|1
+¿Qué dos metales forman el bronce?|Cobre y estaño|Cobre y cinc|Hierro y carbono|Plomo y estaño
+¿Qué dos metales forman el latón?|Cobre y cinc|Cobre y estaño|Hierro y níquel|Plata y cobre
+¿Con qué elemento se combina el hierro para hacer acero?|Con carbono|Con cobre|Con aluminio|Con plata
+¿A qué temperatura equivale el cero absoluto?|−273,15 °C|−100 °C|−459 °C|0 °C
+¿Cómo se llama el paso directo de sólido a gas?|Sublimación|Evaporación|Fusión|Condensación
+¿Qué partícula tiene carga negativa?|El electrón|El protón|El neutrón|El fotón
+¿Qué partículas forman el núcleo de un átomo?|Protones y neutrones|Protones y electrones|Electrones y neutrones|Fotones y electrones
+¿Qué partícula se confirmó en el CERN en 2012?|El bosón de Higgs|El neutrino|El positrón|El quark top
+¿Quién formuló la teoría de la relatividad?|Albert Einstein|Isaac Newton|Niels Bohr|Max Planck
+¿Por qué trabajo recibió Einstein el Nobel de Física?|Por el efecto fotoeléctrico|Por la relatividad|Por la bomba atómica|Por la gravedad cuántica
+¿Quién formuló el principio de incertidumbre?|Werner Heisenberg|Erwin Schrödinger|Paul Dirac|Wolfgang Pauli
+¿Qué animal aparece en el experimento mental de Schrödinger?|Un gato|Un perro|Un ratón|Una paloma
+¿Cuál es aproximadamente la velocidad de la luz?|300.000 km/s|150.000 km/s|1.000.000 km/s|30.000 km/s
+¿Cuánto tarda la luz del Sol en llegar a la Tierra?|Unos 8 minutos|Unos 8 segundos|Una hora|Un día
+¿En qué se mide la intensidad de la corriente eléctrica?|En amperios|En voltios|En vatios|En ohmios
+¿En qué se mide la resistencia eléctrica?|En ohmios|En amperios|En julios|En faradios
+¿En qué se mide la fuerza en el sistema internacional?|En newtons|En julios|En pascales|En vatios
+¿En qué se mide la frecuencia?|En hercios|En decibelios|En teslas|En lúmenes
+¿Quién dijo «dadme un punto de apoyo y moveré el mundo»?|Arquímedes|Pitágoras|Euclides|Tales de Mileto
+¿Qué gritó Arquímedes al salir de la bañera?|¡Eureka!|¡Aleluya!|¡Victoria!|¡Veritas!
+¿Quién descubrió la penicilina?|Alexander Fleming|Louis Pasteur|Robert Koch|Edward Jenner
+¿Quién desarrolló la primera vacuna, contra la viruela?|Edward Jenner|Louis Pasteur|Jonas Salk|Albert Sabin
+¿Quién desarrolló la vacuna contra la rabia?|Louis Pasteur|Robert Koch|Edward Jenner|Alexander Fleming
+¿Quién descubrió los rayos X?|Wilhelm Röntgen|Marie Curie|Henri Becquerel|Ernest Rutherford
+¿En honor a qué país llamó Marie Curie al polonio?|A Polonia|A Portugal|A Finlandia|A Francia
+¿Qué dos elementos descubrieron los Curie?|El polonio y el radio|El uranio y el torio|El radón y el helio|El plutonio y el polonio
+¿Quién propuso la evolución por selección natural en 1859?|Charles Darwin|Jean-Baptiste Lamarck|Gregor Mendel|Thomas Huxley
+¿En qué barco viajó Darwin?|En el Beagle|En el Endeavour|En el Bounty|En el Victory
+¿Con qué planta estudió Mendel la herencia?|Con guisantes|Con judías|Con maíz|Con trigo
+¿Quiénes describieron en 1953 la doble hélice del ADN?|Watson y Crick|Pasteur y Koch|Hooke y Brown|Miller y Urey
+¿Qué científica hizo la «fotografía 51», clave para conocer el ADN?|Rosalind Franklin|Lise Meitner|Barbara McClintock|Dorothy Hodgkin
+¿Qué base del ADN se empareja con la adenina?|La timina|La guanina|La citosina|El uracilo
+¿Cuántos cromosomas tiene una célula humana normal?|46|23|48|44
+¿Qué parte de la célula produce la mayor parte de su energía?|La mitocondria|El núcleo|El ribosoma|La vacuola
+¿Qué orgánulo permite la fotosíntesis?|El cloroplasto|La mitocondria|El lisosoma|El centriolo
+¿Qué pigmento da el color verde a las plantas?|La clorofila|El caroteno|La melanina|La hemoglobina
+¿Qué científico navarro ganó el Nobel por sus estudios de las neuronas?|Santiago Ramón y Cajal|Severo Ochoa|Gregorio Marañón|Miguel Servet
+¿En qué pueblo nació Santiago Ramón y Cajal?|En Petilla de Aragón|En Ayerbe|En Jaca|En Larrés
+¿Qué científico asturiano ganó el Nobel de Medicina en 1959?|Severo Ochoa|Juan Oró|Francisco Grande Covián|Margarita Salas
+¿Qué médico aragonés describió la circulación pulmonar y fue quemado en Ginebra?|Miguel Servet|Andrés Piquer|Arnau de Vilanova|Andrés Laguna
+¿Quién inventó el autogiro?|Juan de la Cierva|Leonardo Torres Quevedo|Isaac Peral|Narcís Monturiol
+¿Qué español botó en 1888 un submarino eléctrico?|Isaac Peral|Juan de la Cierva|Cosme García|Jerónimo de Ayanz
+¿Cuál es el hueso más pequeño del cuerpo humano?|El estribo|El martillo|El yunque|La falange
+¿En qué parte del cuerpo está el estribo?|En el oído|En el pie|En la mano|En la nariz
+¿Dónde está el hueso escafoides?|En la muñeca y en el pie|En la espalda|En la cadera|En el cráneo
+¿Cuántas vértebras cervicales tiene el ser humano?|Siete|Cinco|Nueve|Doce
+¿Cuántas vértebras cervicales tiene una jirafa?|Siete|Catorce|Veintiuna|Treinta
+¿Qué órgano produce la insulina?|El páncreas|El hígado|El bazo|El riñón
+¿Qué órgano produce la bilis?|El hígado|La vesícula|El páncreas|El estómago
+¿Dónde se almacena la bilis?|En la vesícula biliar|En el bazo|En el duodeno|En el riñón
+¿Cuál es el órgano interno más grande?|El hígado|El pulmón|El estómago|El cerebro
+¿Cómo se llama la capa externa de los dientes?|Esmalte|Dentina|Pulpa|Cemento
+¿Qué proteína transporta el oxígeno en la sangre?|La hemoglobina|La insulina|La queratina|El colágeno
+¿Qué células de la sangre ayudan a coagular?|Las plaquetas|Los glóbulos rojos|Los linfocitos|Los eosinófilos
+¿Qué células de la sangre nos defienden de infecciones?|Los glóbulos blancos|Los glóbulos rojos|Las plaquetas|Los eritroblastos
+¿Qué grupo sanguíneo es el donante universal de glóbulos rojos?|O negativo|AB positivo|A positivo|B negativo
+¿Qué grupo sanguíneo es el receptor universal de glóbulos rojos?|AB positivo|O negativo|A negativo|B positivo
+¿Cuál es la arteria más grande del cuerpo?|La aorta|La carótida|La femoral|La pulmonar
+¿Cuántas cavidades tiene el corazón humano?|Cuatro|Dos|Tres|Seis
+¿Qué parte del ojo regula la entrada de luz?|El iris|La retina|La córnea|El cristalino
+¿Qué vitamina produce la piel con la luz del sol?|La D|La C|La A|La K
+¿La falta de qué vitamina provocaba el escorbuto en los marineros?|La C|La D|La B12|La A
+¿Qué parte del cerebro controla sobre todo el equilibrio?|El cerebelo|El hipotálamo|El lóbulo occipital|El hipocampo
+¿Cómo se llama el tendón que une el gemelo con el talón?|Tendón de Aquiles|Tendón rotuliano|Ligamento cruzado|Menisco
+¿Cómo se llama el miedo irracional a los espacios cerrados?|Claustrofobia|Agorafobia|Acrofobia|Aracnofobia
+¿Cómo se llama el miedo irracional a las alturas?|Acrofobia|Claustrofobia|Hidrofobia|Agorafobia
+¿Qué estudia un cardiólogo?|El corazón|Los huesos|La piel|Los nervios
+¿Qué estudia la micología?|Los hongos|Los musgos|Los insectos|Las bacterias
+¿Qué estudia la entomología?|Los insectos|Los peces|Las aves|Los reptiles
+¿Qué estudia la ornitología?|Las aves|Los insectos|Los árboles|Las rocas
+¿Qué estudia la espeleología?|Las cavernas|Los volcanes|Los fósiles|Los ríos
+¿Qué estudia la ictiología?|Los peces|Los anfibios|Los reptiles|Los moluscos
+¿Cuál es el planeta más caliente del sistema solar?|Venus|Mercurio|Marte|Júpiter
+¿Qué planeta gira tumbado, casi de lado?|Urano|Neptuno|Saturno|Venus
+¿Qué planeta tiene la Gran Mancha Roja?|Júpiter|Marte|Saturno|Neptuno
+¿En qué planeta está el monte Olimpo, el mayor volcán conocido?|En Marte|En Venus|En la Tierra|En Mercurio
+¿Cuál es la luna más grande del sistema solar?|Ganímedes|Titán|Europa|Calisto
+¿De qué planeta es satélite Titán?|De Saturno|De Júpiter|De Urano|De Neptuno
+¿Cómo se llaman las dos lunas de Marte?|Fobos y Deimos|Ío y Europa|Titania y Oberón|Tritón y Nereida
+¿En qué año dejó Plutón de considerarse planeta?|En 2006|En 1999|En 2012|En 1987
+¿Cuál es la estrella más cercana al Sol?|Próxima Centauri|Sirio|Alfa Centauri A|Betelgeuse
+¿Cuál es la estrella más brillante del cielo nocturno?|Sirio|La Estrella Polar|Vega|Betelgeuse
+¿Qué galaxia grande está más cerca de la Vía Láctea?|Andrómeda|El Triángulo|El Sombrero|El Remolino
+¿Cada cuántos años pasa el cometa Halley?|Cada 76 más o menos|Cada 50|Cada 100|Cada 33
+¿Quién propuso que la Tierra gira alrededor del Sol en 1543?|Nicolás Copérnico|Galileo Galilei|Johannes Kepler|Tycho Brahe
+¿Quién formuló las leyes del movimiento de los planetas?|Johannes Kepler|Galileo Galilei|Isaac Newton|Edmund Halley
+¿Qué astrónomo descubrió cuatro lunas de Júpiter en 1610?|Galileo Galilei|Kepler|Copérnico|Cassini
+¿Cómo se llama el telescopio espacial lanzado a finales de 2021?|James Webb|Hubble|Kepler|Spitzer
+¿Qué misión llevó a los primeros humanos a la superficie lunar?|Apolo 11|Apolo 13|Apolo 8|Gemini 4
+¿Quién se quedó en órbita mientras Armstrong y Aldrin pisaban la Luna?|Michael Collins|Jim Lovell|Alan Shepard|John Glenn
+¿Cuántas personas han pisado la Luna en el programa Apolo?|Doce|Dos|Seis|Veinticuatro
+¿Cómo se llama el supercontinente que existió hace unos 300 millones de años?|Pangea|Gondwana|Laurasia|Rodinia
+¿Quién propuso la deriva continental?|Alfred Wegener|Charles Lyell|James Hutton|Inge Lehmann
+¿En qué escala se mide la dureza de los minerales?|En la de Mohs|En la de Richter|En la de Beaufort|En la de Kelvin
+¿Qué mide la escala de Beaufort?|La fuerza del viento|Los terremotos|La dureza|La temperatura
+¿Cuál es el mineral más blando de la escala de Mohs?|El talco|El yeso|La calcita|El cuarzo
+¿Qué tipo de roca es el mármol?|Metamórfica|Ígnea|Sedimentaria|Volcánica
+¿Qué tipo de roca es el granito?|Ígnea|Sedimentaria|Metamórfica|Orgánica
+¿Qué roca volcánica flota en el agua?|La piedra pómez|El basalto|La obsidiana|El granito
+¿Cómo se llaman las formaciones que cuelgan del techo de una cueva?|Estalactitas|Estalagmitas|Columnas|Geodas
+¿En qué periodo se extinguieron los grandes dinosaurios?|Al final del Cretácico|Al final del Jurásico|Al final del Triásico|En el Pérmico
+¿Qué capa de la atmósfera contiene la capa de ozono?|La estratosfera|La troposfera|La mesosfera|La termosfera
+¿En qué capa de la atmósfera ocurren casi todos los fenómenos del tiempo?|En la troposfera|En la estratosfera|En la exosfera|En la mesosfera
+¿Cómo se llaman las nubes grandes que traen tormentas?|Cumulonimbos|Cirros|Estratos|Altocúmulos
+¿Qué instrumento mide la presión atmosférica?|El barómetro|El higrómetro|El anemómetro|El termómetro
+¿Qué instrumento mide la velocidad del viento?|El anemómetro|El barómetro|El pluviómetro|El higrómetro
+¿Cuál es el mamífero más ligero del mundo?|La musaraña etrusca|El ratón de campo|El hámster ruso|El topo
+¿Cuál es el único mamífero capaz de volar de verdad?|El murciélago|La ardilla voladora|El colugo|El petauro
+¿Qué mamífero pone huevos?|El ornitorrinco|El canguro|El armadillo|El pangolín
+¿Qué animal vivo tiene la mordida más fuerte jamás medida?|El cocodrilo marino|El león|El tiburón tigre|La hiena
+¿Cuál es el ave más rápida en picado?|El halcón peregrino|El águila real|El vencejo|El albatros
+¿Qué ave tiene la mayor envergadura alar?|El albatros viajero|El cóndor andino|El pelícano|El buitre negro
+¿Cuál es el pez más grande del mundo?|El tiburón ballena|El tiburón blanco|El pez luna|El atún rojo
+¿Cuántos estómagos o cavidades gástricas tiene una vaca?|Cuatro|Uno|Dos|Tres
+¿De qué color es la piel del oso polar bajo el pelo?|Negra|Blanca|Rosa|Marrón
+En los caballitos de mar, ¿quién lleva las crías en la barriga?|El macho|La hembra|Los dos, por turnos|Ninguno: los huevos flotan
+¿Cómo se llama la cría del jabalí?|Jabato|Lechón|Gazapo|Lobezno
+¿Cómo se llama la cría del conejo?|Gazapo|Lebrato|Jabato|Corcino
+¿Cómo se llama la cría de la liebre?|Lebrato|Gazapo|Corzo|Osezno
+¿Cómo se llama la cría del ciervo?|Cervatillo|Rebeco|Ternasco|Potrillo
+¿Cómo se llama el conjunto de cerdos?|Piara|Jauría|Recua|Bandada
+¿Por qué es famosa la oveja Dolly?|Fue el primer mamífero clonado de una célula adulta|Fue la primera oveja en el espacio|Fue la oveja que más años vivió|Fue la primera oveja con dos cabezas
+¿Qué subespecie de cabra pirenaica se extinguió en Ordesa en el año 2000?|El bucardo|El rebeco|El muflón|El sarrio
+¿Cómo se llama en Aragón al rebeco?|Sarrio|Bucardo|Corzo|Muflón
+¿Qué ave rompe huesos lanzándolos desde el aire?|El quebrantahuesos|El alimoche|El buitre leonado|El milano
+¿Qué árbol produce el corcho?|El alcornoque|La encina|El haya|El castaño
+¿De qué flor se obtiene el azafrán?|De una flor de crocus|De la margarita|De la amapola|Del girasol
+¿Qué provincia aragonesa es famosa por el azafrán del Jiloca?|Teruel|Huesca|Zaragoza|Ninguna
+¿Cuál es la seta venenosa más mortal de Europa?|Amanita phalloides|Amanita muscaria|Boletus satanas|Lactarius torminosus
+¿De qué animal es ingrediente el caviar tradicional?|Del esturión|Del salmón|Del bacalao|De la trucha
+¿Cuál es el valor aproximado de pi?|3,1416|2,7183|1,6180|1,4142
+¿Cuál es el valor aproximado del número áureo?|1,618|3,142|2,718|1,414
+¿Cuál es la raíz cuadrada de 169?|13|17|14|12
+¿Cuál es el único número primo par?|2|4|1|6
+¿Cómo se llama el lado más largo de un triángulo rectángulo?|Hipotenusa|Cateto|Mediana|Bisectriz
+¿Cuánto suman los ángulos interiores de un triángulo?|180 grados|360 grados|90 grados|270 grados
+¿Cuántos lados tiene un dodecágono?|Doce|Diez|Once|Veinte
+¿Qué número sigue en la serie 1, 1, 2, 3, 5, 8…?|13|11|12|15
+¿Cuánto vale el número romano D?|500|1.000|50|100
+¿En qué base numérica trabajan los ordenadores?|En base 2|En base 10|En base 5|En base 12
+¿Cuántos bits tiene un byte?|Ocho|Dos|Diez|Dieciséis
+¿Quién se considera la primera programadora de la historia?|Ada Lovelace|Grace Hopper|Hedy Lamarr|Margaret Hamilton
+¿Quién propuso la World Wide Web en el CERN?|Tim Berners-Lee|Bill Gates|Vint Cerf|Steve Jobs
+¿Qué actriz de Hollywood patentó un sistema precursor de las comunicaciones inalámbricas?|Hedy Lamarr|Greta Garbo|Ava Gardner|Lauren Bacall
+¿Quién fundó Microsoft junto a Bill Gates?|Paul Allen|Steve Wozniak|Steve Ballmer|Larry Page
+¿Quién fundó Apple junto a Steve Jobs y Ronald Wayne?|Steve Wozniak|Bill Gates|Paul Allen|Jony Ive
+¿Qué significa la «G» en 4G o 5G?|Generación|Gigabyte|Global|Gigahercio
+¿Quién inventó la pila eléctrica?|Alessandro Volta|Luigi Galvani|Michael Faraday|André-Marie Ampère
+¿Qué inventor apostó por la corriente alterna frente a Edison?|Nikola Tesla|Guglielmo Marconi|Thomas Alva|Samuel Morse
+¿Qué inventó Alfred Nobel?|La dinamita|La pólvora|El cañón|La nitroglicerina
+¿Qué premio Nobel no se entrega en Estocolmo sino en Oslo?|El de la Paz|El de Medicina|El de Física|El de Literatura
+¿Cuál de estas ciencias NO tiene premio Nobel?|Matemáticas|Física|Química|Medicina
+¿Qué medalla se considera «el Nobel» de las matemáticas?|La Fields|La Turing|La Copley|La Gauss de oro

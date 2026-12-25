@@ -1,0 +1,170 @@
+¿Cuál es la capital de Australia?|Canberra|Sídney|Melbourne|Perth
+¿Cuál es la capital de Canadá?|Ottawa|Toronto|Montreal|Vancouver
+¿Cuál es la capital de Turquía?|Ankara|Estambul|Esmirna|Antalya
+¿Cuál es la capital de Brasil?|Brasilia|Río de Janeiro|São Paulo|Salvador de Bahía
+¿Cuál es la capital de Suiza?|Berna|Zúrich|Ginebra|Basilea
+¿Cuál es la capital de Nueva Zelanda?|Wellington|Auckland|Christchurch|Dunedin
+¿Cuál es la capital de Vietnam?|Hanói|Ciudad Ho Chi Minh|Da Nang|Vientián
+¿Cuál es la capital de Mongolia?|Ulán Bator|Astaná|Biskek|Ulán-Udé
+¿Cuál es la capital de Islandia?|Reikiavik|Akureyri|Tórshavn|Nuuk
+¿Cuál es la capital de Eslovenia?|Liubliana|Zagreb|Bratislava|Maribor
+¿Cuál es la capital de Eslovaquia?|Bratislava|Liubliana|Košice|Praga
+¿Cuál es la capital de Letonia?|Riga|Tallin|Vilna|Minsk
+¿Cuál es la capital de Estonia?|Tallin|Riga|Vilna|Helsinki
+¿Cuál es la capital de Lituania?|Vilna|Riga|Tallin|Kaunas
+¿Cuál es la capital de Bulgaria?|Sofía|Bucarest|Skopie|Plovdiv
+¿Cuál es la capital de Rumanía?|Bucarest|Budapest|Sofía|Cluj-Napoca
+¿Cuál es la capital de Kenia?|Nairobi|Mombasa|Kampala|Dodoma
+¿Cuál es la capital de Etiopía?|Adís Abeba|Asmara|Jartum|Nairobi
+¿Cuál es la capital de Senegal?|Dakar|Bamako|Conakri|Abiyán
+¿Cuál es la capital de Nigeria?|Abuya|Lagos|Kano|Accra
+¿Cuál es la capital de Pakistán?|Islamabad|Karachi|Lahore|Kabul
+¿Cuál es la capital de Filipinas?|Manila|Cebú|Yakarta|Dávao
+¿Cuál es la capital de Birmania desde 2005?|Naipyidó|Rangún|Mandalay|Vientián
+¿Cuál es la capital de Kazajistán?|Astaná|Almaty|Taskent|Bakú
+¿Cuál es la capital de Uruguay?|Montevideo|Asunción|Punta del Este|Salto
+¿Cuál es la capital de Paraguay?|Asunción|Montevideo|Encarnación|Sucre
+¿Cuál es la capital constitucional de Bolivia?|Sucre|La Paz|Santa Cruz|Cochabamba
+¿Cuál es la capital de Ecuador?|Quito|Guayaquil|Cuenca|Loja
+¿Cuál es la capital de Honduras?|Tegucigalpa|San Pedro Sula|Managua|San Salvador
+¿Cuál es la capital de Nicaragua?|Managua|León|Tegucigalpa|San José
+¿Cuál es la capital de Jamaica?|Kingston|Nasáu|Montego Bay|Puerto España
+¿Cuál es la capital de Georgia, el país del Cáucaso?|Tiflis|Ereván|Bakú|Batumi
+¿Cuál es la capital de Armenia?|Ereván|Tiflis|Bakú|Gyumri
+¿Cuál es la capital de Siria?|Damasco|Alepo|Beirut|Amán
+¿Cuál es la capital de Jordania?|Amán|Petra|Damasco|Áqaba
+¿Cuál es la capital del estado de Nueva York?|Albany|Nueva York|Búfalo|Siracusa
+¿Cuál es la capital del estado de California?|Sacramento|Los Ángeles|San Francisco|San Diego
+¿Cuál es el lago más profundo del mundo?|El Baikal|El Tanganica|El Superior|El Titicaca
+¿Cuál es el mayor lago de agua salada del mundo?|El mar Caspio|El mar Muerto|El mar de Aral|El Gran Lago Salado
+¿Cuál es el punto más bajo de la superficie terrestre emergida?|La orilla del mar Muerto|El Valle de la Muerte|La depresión de Turfán|El lago Assal
+¿Dónde está la fosa oceánica más profunda?|En las Marianas, en el Pacífico|En Puerto Rico, en el Atlántico|En Java, en el Índico|En el Ártico
+¿Cuál es la segunda montaña más alta del mundo?|El K2|El Kanchenjunga|El Lhotse|El Annapurna
+¿Cuál es la montaña más alta de África?|El Kilimanjaro|El monte Kenia|El Toubkal|El Ras Dashen
+¿Cuál es la montaña más alta de América?|El Aconcagua|El Denali|El Chimborazo|El Huascarán
+¿Cuál es la montaña más alta de América del Norte?|El Denali|El Logan|El Pico de Orizaba|El Rainier
+¿Cuál es el pico más alto de la península ibérica?|El Mulhacén|El Aneto|El Veleta|El Teide
+¿Qué altitud tiene el Aneto, aproximadamente?|3.404 metros|2.998 metros|3.718 metros|3.190 metros
+¿Cuántos países tienen frontera con Alemania?|Nueve|Siete|Ocho|Seis
+¿Qué dos países tienen la frontera común más larga del mundo?|Canadá y Estados Unidos|Rusia y Kazajistán|Argentina y Chile|China y Mongolia
+¿Qué país africano está completamente rodeado por Sudáfrica?|Lesoto|Esuatini|Botsuana|Ruanda
+¿Cuáles son los dos países de Sudamérica sin salida al mar?|Bolivia y Paraguay|Uruguay y Paraguay|Bolivia y Ecuador|Paraguay y Guyana
+¿Qué país tiene más husos horarios contando sus territorios?|Francia|Rusia|Estados Unidos|Reino Unido
+¿Qué país tiene más islas, según los recuentos habituales?|Suecia|Indonesia|Filipinas|Grecia
+¿Cuál es la isla más grande del Mediterráneo?|Sicilia|Cerdeña|Chipre|Creta
+¿Cuál es la isla más grande del mundo, sin contar Australia?|Groenlandia|Nueva Guinea|Borneo|Madagascar
+¿Entre cuántos países se reparte la isla de Borneo?|Tres|Dos|Uno|Cuatro
+¿Qué estrecho separa Asia de América?|El de Bering|El de Magallanes|El de Malaca|El de Davis
+¿Qué estrecho separa la parte europea de la asiática de Estambul?|El Bósforo|Los Dardanelos|El de Ormuz|El de Mesina
+¿Qué estrecho separa Sicilia de la península italiana?|El de Mesina|El de Bonifacio|El de Otranto|El de Kerch
+¿Qué estrecho separa Córcega de Cerdeña?|El de Bonifacio|El de Mesina|El de Sicilia|El de Otranto
+¿Qué canal une el Mediterráneo con el mar Rojo?|El de Suez|El de Corinto|El de Panamá|El de Kiel
+¿Qué mar baña las costas de Croacia?|El Adriático|El Egeo|El Tirreno|El Negro
+¿Qué mar hay entre Grecia y Turquía?|El Egeo|El Jónico|El Adriático|El Caspio
+¿Qué río pasa por Viena, Bratislava, Budapest y Belgrado?|El Danubio|El Rin|El Elba|El Vístula
+¿En qué mar desemboca el Danubio?|En el mar Negro|En el Adriático|En el Báltico|En el Egeo
+¿Cuál es el río más largo de Europa?|El Volga|El Danubio|El Dniéper|El Rin
+¿Qué río pasa por Roma?|El Tíber|El Arno|El Po|El Adigio
+¿Qué río pasa por Florencia?|El Arno|El Tíber|El Po|El Sena
+¿Qué río pasa por Praga?|El Moldava|El Danubio|El Elba|El Óder
+¿Qué río pasa por Bagdad?|El Tigris|El Éufrates|El Jordán|El Indo
+¿Qué río forma el Gran Cañón?|El Colorado|El Misuri|El Columbia|El Bravo
+¿Qué ríos se unen para formar el Nilo en Jartum?|El Nilo Blanco y el Nilo Azul|El Nilo Rojo y el Nilo Verde|El Congo y el Níger|El Atbara y el Zambeze
+¿En qué río están las cataratas Victoria?|En el Zambeze|En el Nilo|En el Congo|En el Limpopo
+¿Entre qué dos países están las cataratas del Iguazú?|Argentina y Brasil|Brasil y Uruguay|Paraguay y Bolivia|Argentina y Chile
+¿En qué país está el Salto Ángel, la catarata más alta del mundo?|En Venezuela|En Colombia|En Brasil|En Guyana
+¿En qué provincia nace el Ebro?|En Cantabria|En Burgos|En Álava|En La Rioja
+¿En qué provincia nace el Guadalquivir?|En Jaén|En Granada|En Córdoba|En Albacete
+¿En qué sierra se considera que nace el Tajo?|En la de Albarracín|En la de Gredos|En la de Guadarrama|En la de Cazorla
+¿En qué provincia nace el Tajo?|En Teruel|En Cuenca|En Guadalajara|En Toledo
+¿En qué ciudad desemboca el Duero?|En Oporto|En Lisboa|En Aveiro|En Vigo
+¿Qué río pasa por Valladolid?|El Pisuerga|El Tormes|El Arlanza|El Esla
+¿Qué río pasa por Salamanca?|El Tormes|El Duero|El Pisuerga|El Eresma
+¿Qué río pasa por Burgos?|El Arlanzón|El Duero|El Ebro|El Pisuerga
+¿Qué río pasa por Cuenca junto al Huécar?|El Júcar|El Cabriel|El Tajo|El Turia
+¿Qué río pasa por la ciudad de Huesca?|El Isuela|El Gállego|El Cinca|El Alcanadre
+¿Qué río pasa por Jaca?|El Aragón|El Gállego|El Ara|El Cinca
+¿Qué río recorre el valle de Ordesa?|El Arazas|El Ésera|El Veral|El Noguera
+¿Qué comarca oscense tiene su capital en Boltaña y Aínsa?|El Sobrarbe|La Ribagorza|La Litera|El Somontano
+¿Qué localidad es la capital del Somontano?|Barbastro|Monzón|Binéfar|Graus
+¿Cuál es la provincia española con menos habitantes por kilómetro cuadrado?|Soria|Teruel|Cuenca|Zamora
+¿Cuál es la provincia más extensa de España?|Badajoz|Cáceres|Ciudad Real|Zaragoza
+¿Cuál es la provincia más pequeña de España?|Guipúzcoa|Vizcaya|Álava|La Rioja
+¿Cuál es la comunidad autónoma más extensa?|Castilla y León|Andalucía|Castilla-La Mancha|Aragón
+¿Cuál es la comunidad autónoma más poblada?|Andalucía|Cataluña|Madrid|Comunidad Valenciana
+¿Qué provincias forman Extremadura?|Cáceres y Badajoz|Cáceres y Salamanca|Badajoz y Huelva|Mérida y Plasencia
+¿Cuál de estas comunidades tiene una sola provincia?|Cantabria|Aragón|Extremadura|Galicia
+¿Qué provincia andaluza no tiene costa y limita con Ciudad Real y Albacete?|Jaén|Granada|Huelva|Almería
+¿A qué provincia pertenece Ponferrada?|A León|A Lugo|A Ourense|A Zamora
+¿A qué provincia pertenece Ronda?|A Málaga|A Cádiz|A Sevilla|A Granada
+¿A qué provincia pertenece Trujillo, el pueblo de Pizarro?|A Cáceres|A Badajoz|A Toledo|A Ávila
+¿A qué provincia pertenece Benidorm?|A Alicante|A Valencia|A Castellón|A Murcia
+¿A qué provincia pertenece Mérida?|A Badajoz|A Cáceres|A Huelva|A Córdoba
+¿Qué islote canario se unió administrativamente como octava isla?|La Graciosa|Lobos|Alegranza|Montaña Clara
+¿En qué isla está el parque nacional de Garajonay?|En La Gomera|En La Palma|En El Hierro|En Tenerife
+¿En qué isla está el parque nacional de Timanfaya?|En Lanzarote|En Fuerteventura|En La Palma|En Gran Canaria
+¿En qué isla española entró en erupción un volcán en 2021?|En La Palma|En El Hierro|En Lanzarote|En Tenerife
+¿Qué parque nacional está en Cataluña?|Aigüestortes|Ordesa|Cabañeros|Monfragüe
+¿En qué provincia está el parque nacional de Monfragüe?|En Cáceres|En Badajoz|En Toledo|En Ciudad Real
+¿En qué provincia están las Tablas de Daimiel?|En Ciudad Real|En Albacete|En Cuenca|En Toledo
+¿Cómo se llama a los habitantes de Ciudad Rodrigo?|Mirobrigenses|Rodrigueños|Ciudadrealeños|Charros
+¿Cómo se llama a los habitantes de Calatayud?|Bilbilitanos|Calatayudenses|Calatravos|Daroqueños
+¿Cómo se llama a los habitantes de Badajoz?|Pacenses|Badajocinos|Emeritenses|Bajoceños
+¿Cómo se llama a los habitantes de Huelva?|Onubenses|Huelvanos|Hispalenses|Gaditanos
+¿Cómo se llama a los habitantes de Cádiz?|Gaditanos|Cadiceños|Jerezanos|Algecireños
+¿Cómo se llama a los habitantes de Jaca?|Jacetanos|Jaqueños|Jacobinos|Jacenses del Sur
+¿Cómo se llama a los habitantes de Mónaco?|Monegascos|Monaquenses|Moneses|Monacales
+¿Cómo se llama a los habitantes de Río de Janeiro?|Cariocas|Paulistas|Bahianos|Gauchos
+¿Qué país se llamaba antes Ceilán?|Sri Lanka|Birmania|Tailandia|Maldivas
+¿Qué país se llamaba antes Siam?|Tailandia|Camboya|Laos|Malasia
+¿Qué país se llamaba antes Persia?|Irán|Irak|Siria|Afganistán
+¿Qué país se llamaba antes Rodesia del Sur?|Zimbabue|Zambia|Malaui|Namibia
+¿Qué país se llamaba antes Alto Volta?|Burkina Faso|Malí|Níger|Benín
+¿Cómo se llamaba antes Estambul?|Constantinopla|Antioquía|Esmirna|Éfeso
+¿Qué ciudad rusa se llamó Leningrado?|San Petersburgo|Volgogrado|Kaliningrado|Ekaterimburgo
+¿Qué ciudad rusa se llamó Stalingrado?|Volgogrado|San Petersburgo|Samara|Rostov
+¿Cuál es la moneda de Suiza?|El franco suizo|El euro|La corona|El marco
+¿Cuál es la moneda de Polonia?|El esloti|El euro|El forinto|La corona
+¿Cuál es la moneda de Hungría?|El forinto|El esloti|El euro|El leu
+¿Cuál es la moneda de India?|La rupia|El yen|El baht|El dinar
+¿Cuál es la moneda de Tailandia?|El baht|El dong|El ringgit|El won
+¿Cuál es la moneda de Corea del Sur?|El won|El yen|El yuan|El baht
+¿Cuál es la moneda de Rusia?|El rublo|La grivna|El zloty|El lari
+¿Cuál es la moneda de Marruecos?|El dírham|El dinar|La libra|El rial
+¿Cuál es la moneda de Perú?|El sol|El peso|El bolívar|El guaraní
+¿Cuál es la moneda de Suecia?|La corona sueca|El euro|El marco|El florín
+¿Qué país abandonó la Unión Europea en 2020?|El Reino Unido|Suiza|Noruega|Islandia
+¿Cuál de estos países NO pertenece a la Unión Europea?|Noruega|Finlandia|Malta|Irlanda
+¿Qué ciudad es la sede principal de la Comisión Europea?|Bruselas|Estrasburgo|Luxemburgo|Fráncfort
+¿En qué ciudad está la sede del Banco Central Europeo?|En Fráncfort|En Bruselas|En París|En Luxemburgo
+¿En qué ciudad está la sede central de la ONU?|En Nueva York|En Ginebra|En Viena|En Washington
+¿Qué país tiene una bandera que no es ni rectangular ni cuadrada?|Nepal|Bután|Suiza|Malta
+¿Qué bandera nacional es cuadrada, además de la del Vaticano?|La de Suiza|La de Austria|La de Mónaco|La de Dinamarca
+¿Qué país tiene un cedro en su bandera?|Líbano|Chipre|Canadá|Israel
+¿Qué país tiene un dragón en su bandera?|Bután|China|Mongolia|Vietnam
+¿Qué país tiene el mapa de su isla en la bandera?|Chipre|Malta|Islandia|Irlanda
+¿Qué país latinoamericano tiene como idiomas oficiales el español y el guaraní?|Paraguay|Uruguay|Perú|Honduras
+¿Cuál es el país africano donde el español es lengua oficial?|Guinea Ecuatorial|Angola|Cabo Verde|Gabón
+¿Cuál es la lengua oficial de Angola?|El portugués|El francés|El inglés|El español
+¿Qué lengua se habla mayoritariamente en Irán?|El persa o farsi|El árabe|El turco|El urdu
+¿Cuántas lenguas oficiales tiene Suiza a nivel nacional?|Cuatro|Tres|Dos|Una
+¿Cuál es la cuarta lengua nacional de Suiza?|El romanche|El friulano|El luxemburgués|El occitano
+¿Qué paralelo se tomó como frontera de referencia entre las dos Coreas?|El 38|El 49|El 17|El 45
+¿Qué línea imaginaria marca los cero grados de longitud?|El meridiano de Greenwich|El ecuador|El trópico de Cáncer|La línea de cambio de fecha
+¿Qué trópico cruza México y el norte de África?|El de Cáncer|El de Capricornio|El ecuador|El círculo polar
+¿En qué desierto está la zona no polar más seca del planeta?|En el de Atacama|En el del Sáhara|En el del Gobi|En el del Namib
+¿En qué país está el desierto de Atacama?|En Chile|En Perú|En Argentina|En Bolivia
+¿En qué país está la ciudad de Petra?|En Jordania|En Egipto|En Israel|En Siria
+¿En qué país están los templos de Angkor?|En Camboya|En Tailandia|En Vietnam|En Laos
+¿En qué país está la ciudad de Tombuctú?|En Malí|En Níger|En Senegal|En Chad
+¿En qué país está el volcán Krakatoa?|En Indonesia|En Filipinas|En Japón|En Papúa Nueva Guinea
+¿Qué archipiélago pertenece a Ecuador y estudió Darwin?|Las Galápagos|Las Malvinas|Las Azores|Las Marquesas
+¿A qué país pertenecen las islas Azores?|A Portugal|A España|Al Reino Unido|A Francia
+¿A qué país pertenece la isla de Pascua?|A Chile|A Perú|A Ecuador|A Francia
+¿A qué país pertenecen las islas Feroe?|A Dinamarca|A Noruega|A Islandia|Al Reino Unido
+¿Cuántos estados tiene Estados Unidos?|50|48|52|51
+¿Cuál es el estado más grande de Estados Unidos?|Alaska|Texas|California|Montana
+¿Qué ciudad se conoce como «la Ciudad Eterna»?|Roma|Atenas|Jerusalén|Estambul
+¿Qué ciudad europea tiene un barrio llamado Montmartre?|París|Marsella|Bruselas|Lyon
+¿En qué ciudad está la Puerta de Brandeburgo?|En Berlín|En Múnich|En Viena|En Praga
+¿En qué ciudad está la Sirenita sobre una roca del puerto?|En Copenhague|En Estocolmo|En Oslo|En Helsinki

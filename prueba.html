@@ -1,8 +1,0 @@
-<!doctype html><meta charset=utf-8><title>Prueba</title><pre id=o style="font:13px/1.5 monospace;white-space:pre-wrap"></pre><script type=module>
-import {Red} from './js/red.js';const o=document.getElementById('o');const log=s=>o.textContent+=s+'\n';
-const sala='T'+Math.random().toString(36).slice(2,8);const t={};
-for(const via of ['rep','mqtt','p2p']){let n=0;const a=new Red({sala:sala+via,pantalla:true,vias:[via],recibe(d,v){log(`${via}: ida y vuelta por ${v} ${(performance.now()-d.t)|0} ms n=${d.n}`)}});
-const vistos={};const b=new Red({sala:sala+via,pantalla:false,vias:[via],recibe(d){b.envia(d)}});
-setInterval(()=>{if(n<4&&a.abiertas&&b.abiertas)a.envia({t:performance.now(),n:n++})},1500);setTimeout(()=>log(via+' A '+a.vias.map(v=>v.nombre+':'+v.abierta)+'\n'+via+' B '+b.vias.map(v=>v.nombre+':'+v.abierta)),14000)}
-setTimeout(()=>log('FIN'),20000);
-</script>
