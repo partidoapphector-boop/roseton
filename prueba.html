@@ -1,0 +1,7 @@
+<!doctype html><meta charset=utf-8><title>Prueba</title><pre id=o></pre><script>
+const B=['wss://broker.emqx.io:8084/mqtt','wss://broker.hivemq.com:8884/mqtt','wss://test.mosquitto.org:8081/mqtt','wss://mqtt.eclipseprojects.io:443/mqtt','wss://broker-cn.emqx.io:8084/mqtt'];
+const o=document.getElementById('o');const log=s=>o.textContent+=s+'\n';
+for(const u of B){const t=performance.now();try{const w=new WebSocket(u,'mqtt');w.binaryType='arraybuffer';
+w.onopen=()=>{log(u+' abierto '+(performance.now()-t|0)+'ms');const id='t'+Math.random().toString(36).slice(2,12);const b=[0,4,77,81,84,84,4,2,0,60,0,id.length,...[...id].map(c=>c.charCodeAt(0))];w.send(new Uint8Array([16,b.length,...b]))};
+w.onmessage=e=>log(u+' respuesta '+[...new Uint8Array(e.data)]+' '+(performance.now()-t|0)+'ms');w.onerror=()=>log(u+' error');w.onclose=e=>log(u+' cerrado '+e.code)}catch(e){log(u+' '+e)}}
+</script>
